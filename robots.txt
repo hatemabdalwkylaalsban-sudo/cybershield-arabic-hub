@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://cybershield-arabic.netlify.app/sitemap.xml
+Sitemap: https://hatemabdalwkylaalsban-sudo.github.io/sitemap.xml
