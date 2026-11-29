@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="صورة رمزية لأمن سيبراني">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#16202b"/>
+      <stop offset=".55" stop-color="#0e141d"/>
+      <stop offset="1" stop-color="#090c12"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#00f5ff"/>
+      <stop offset="1" stop-color="#4edea3"/>
+    </linearGradient>
+    <radialGradient id="halo" cx=".5" cy=".45" r=".55">
+      <stop offset="0" stop-color="#00f5ff" stop-opacity=".38"/>
+      <stop offset=".62" stop-color="#00f5ff" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#00f5ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="256" height="256" fill="url(#bg)"/>
+
+  <g stroke="#4edea3" stroke-opacity=".13" stroke-width="1">
+    <path d="M0 64h256M0 128h256M0 192h256M64 0v256M128 0v256M192 0v256"/>
+  </g>
+
+  <circle cx="128" cy="118" r="100" fill="url(#halo)"/>
+
+  <g fill="none" stroke="#4edea3" stroke-opacity=".55" stroke-width="3"
+     stroke-linecap="round" stroke-linejoin="round">
+    <path d="M24 84h22l10 10"/>
+    <path d="M232 84h-22l-10 10"/>
+    <path d="M24 178h20l12-12"/>
+    <path d="M232 178h-20l-12-12"/>
+  </g>
+  <g fill="#4edea3" fill-opacity=".8">
+    <circle cx="24" cy="84" r="4"/>
+    <circle cx="232" cy="84" r="4"/>
+    <circle cx="24" cy="178" r="4"/>
+    <circle cx="232" cy="178" r="4"/>
+  </g>
+
+  <path d="M128 40 64 65v57c0 38 26 71 64 84 38-13 64-46 64-84V65l-64-25Z"
+        fill="#0b1119" stroke="url(#edge)" stroke-width="7" stroke-linejoin="round"/>
+
+  <path d="M128 62 82 80v42c0 30 20 56 46 67 26-11 46-37 46-67V80l-46-18Z"
+        fill="none" stroke="#00f5ff" stroke-opacity=".26" stroke-width="2"/>
+
+  <circle cx="128" cy="115" r="15" fill="url(#edge)"/>
+  <path d="M121.5 129h13L139 161h-22l4.5-32Z" fill="url(#edge)"/>
+</svg>

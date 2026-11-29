@@ -1,0 +1,1018 @@
+<!DOCTYPE html>
+
+<html class="dark" dir="rtl" lang="ar"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&amp;family=JetBrains+Mono:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "secondary-fixed": "#6ffbbe", "primary-container": "#00f5ff", "secondary-container": "#00a572", "on-error": "#690005", "primary-fixed-dim": "#00dce5", "surface-container-highest": "#32353d", "on-tertiary": "#3c0091", "on-secondary": "#003824", "surface-container-lowest": "#0b0e15", "on-surface": "#e1e2ec", "background": "#10131a", "outline-variant": "#3a494a", "surface-container-low": "#191b23", "surface-dim": "#10131a", "tertiary-container": "#e5d7ff", "on-tertiary-fixed": "#23005c", "error-container": "#93000a", "on-error-container": "#ffdad6", "outline": "#849495", "on-primary-container": "#006c71", "inverse-primary": "#00696e", "on-secondary-fixed-variant": "#005236", "on-primary": "#003739", "tertiary": "#fef8ff", "on-secondary-container": "#00311f", "on-background": "#e1e2ec", "on-primary-fixed-variant": "#004f53", "primary": "#e9feff", "tertiary-fixed-dim": "#d0bcff", "surface-variant": "#32353d", "on-primary-fixed": "#002021", "surface-bright": "#363941", "inverse-on-surface": "#2d3038", "on-tertiary-container": "#703eda", "on-surface-variant": "#b9caca", "surface-container-high": "#272a32", "secondary": "#4edea3", "error": "#ffb4ab", "on-secondary-fixed": "#002113", "secondary-fixed-dim": "#4edea3", "surface": "#10131a", "on-tertiary-fixed-variant": "#5516be", "inverse-surface": "#e1e2ec", "surface-container": "#1d1f27", "surface-tint": "#00dce5", "primary-fixed": "#63f7ff", "tertiary-fixed": "#e9ddff" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "space-sm": "0.5rem", "gutter-mobile": "0.75rem", "margin-mobile": "1rem", "gutter": "1.25rem", "space-xs": "0.25rem", "space-xl": "2.5rem", "margin": "2rem", "space-md": "1rem", "space-lg": "1.5rem" }, "fontFamily": { "body-lg": [ "IBM Plex Sans" ], "code-snippet": [ "JetBrains Mono" ], "headline-md": [ "IBM Plex Sans" ], "label-status": [ "JetBrains Mono" ], "body-md": [ "IBM Plex Sans" ], "label-caps": [ "JetBrains Mono" ], "code-terminal": [ "JetBrains Mono" ], "headline-lg-mobile": [ "IBM Plex Sans" ], "headline-lg": [ "IBM Plex Sans" ], "headline-sm": [ "IBM Plex Sans" ], "body-sm": [ "IBM Plex Sans" ], "display-hero": [ "IBM Plex Sans" ], "display-hero-mobile": [ "IBM Plex Sans" ] }, "fontSize": { "body-lg": [ "16px", { "lineHeight": "26px", "fontWeight": "400" } ], "code-snippet": [ "12px", { "lineHeight": "18px", "fontWeight": "400" } ], "headline-md": [ "24px", { "lineHeight": "34px", "fontWeight": "600" } ], "label-status": [ "12px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "700" } ], "body-md": [ "14px", { "lineHeight": "22px", "fontWeight": "400" } ], "label-caps": [ "11px", { "lineHeight": "14px", "letterSpacing": "0.08em", "fontWeight": "600" } ], "code-terminal": [ "13px", { "lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "500" } ], "headline-lg-mobile": [ "24px", { "lineHeight": "32px", "letterSpacing": "0em", "fontWeight": "600" } ], "headline-lg": [ "32px", { "lineHeight": "42px", "letterSpacing": "-0.01em", "fontWeight": "600" } ], "headline-sm": [ "18px", { "lineHeight": "26px", "fontWeight": "600" } ], "body-sm": [ "12px", { "lineHeight": "18px", "fontWeight": "400" } ], "display-hero": [ "48px", { "lineHeight": "60px", "letterSpacing": "-0.02em", "fontWeight": "700" } ], "display-hero-mobile": [ "32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700" } ] } } } };</script></head><body class="bg-background text-on-surface font-body-md text-body-md antialiased selection:bg-primary-container selection:text-on-primary-container min-h-screen"><header class="fixed top-0 left-0 right-0 z-50 w-full bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.5)]"><div class="h-20 w-full px-gutter flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-lg shrink-0"><div class="flex items-center gap-space-sm"><span class="inline-flex items-center justify-center" style="width:32px;height:32px;border-radius:9px;background:rgba(0,245,255,.08);border:1px solid rgba(0,245,255,.28)"><svg viewBox="0 0 24 24" fill="none" stroke="#00f5ff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="width:20px;height:20px"><path d="M12 2.5 4.5 5.5v6c0 4.6 3.1 8.6 7.5 10 4.4-1.4 7.5-5.4 7.5-10v-6L12 2.5Z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg></span><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-primary font-bold tracking-tight">CyberShield</span><span class="font-label-caps text-label-caps text-secondary font-semibold">منصة درع الأمن العربي</span></div></div><div class="hidden xl:flex items-center bg-surface-container-low px-space-md py-space-xs rounded-xl gap-space-sm text-on-surface-variant"><span class="material-symbols-outlined text-outline">search</span><span class="font-body-sm text-body-sm">البحث في 27 قطاعاً وأداة...</span><kbd class="font-code-snippet text-code-snippet bg-surface-container-highest px-space-xs rounded-DEFAULT text-primary-fixed-dim" dir="ltr">Ctrl+K</kbd></div></div><nav class="hidden lg:flex items-center gap-space-xs" data-active-classes="bg-surface-container-high text-primary-fixed font-bold rounded-lg shadow-[0_0_12px_rgba(0,245,255,0.15)]"><a aria-current="page" class="px-space-md py-space-sm transition-colors bg-surface-container-high text-primary-fixed font-bold rounded-lg shadow-[0_0_12px_rgba(0,245,255,0.15)]" data-path="home-explore-domains" href="/home">الرئيسية / الاستكشاف</a><a class="px-space-md py-space-sm rounded-lg font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="tools-cli-cheatsheets" href="/cli">مستودع الأدوات والأوامر</a><a class="px-space-md py-space-sm rounded-lg font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="database-sql-architecture" href="/sql">هيكل قاعدة البيانات والـ SQL</a><a class="px-space-md py-space-sm rounded-lg font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="curricula-comptia" href="#" title="قسم الشهادات قيد الإنشاء" aria-disabled="true" style="opacity:.55;cursor:not-allowed">المسارات والشهادات</a></nav><div class="flex items-center gap-space-md shrink-0"><div class="hidden sm:flex items-center gap-space-xs bg-surface-container-low px-space-sm py-space-xs rounded-full shadow-[0_0_10px_rgba(78,222,163,0.15)]"><span class="w-2.5 h-2.5 rounded-full bg-secondary animate-pulse"></span><span class="font-label-status text-label-status text-secondary">حالة الشبكة: مؤمنة 100%</span></div><div class="flex items-center gap-space-xs text-on-surface-variant"><button class="px-space-xs py-space-xs hover:text-primary transition-colors font-code-terminal text-code-terminal" type="button">EN</button><span class="text-outline-variant">|</span><button class="px-space-xs py-space-xs text-primary font-bold text-body-sm" type="button">عربي</button></div><button class="relative p-space-xs text-on-surface-variant hover:text-primary transition-colors" type="button"><span class="material-symbols-outlined">notifications</span><span class="absolute top-1 right-1 w-2 h-2 rounded-full bg-error animate-ping"></span><span class="absolute top-1 right-1 w-2 h-2 rounded-full bg-error"></span></button><div class="flex items-center gap-space-sm pl-space-xs"><div class="hidden md:flex flex-col text-left"><span class="font-body-sm text-body-sm font-semibold text-on-surface text-right">زائر</span><span class="font-label-caps text-label-caps text-primary-fixed-dim text-right">مستخدم المنصة</span></div><img alt="زائر" class="w-8 h-8 rounded-full object-cover ring-1 ring-primary-container/40" src="/assets/avatar.svg"/></div></div></div></header><main class="w-full pt-20 bg-background min-h-screen"><div class="flex flex-col w-full">
+<!-- Top Ambient Glow Field & Hero Visual Canvas -->
+<section class="relative w-full overflow-hidden bg-surface-container-lowest py-space-xl px-gutter">
+<!-- Atmospheric Ambient Grid & Photonic Spotlights -->
+<div class="absolute inset-0 pointer-events-none opacity-20 bg-[radial-gradient(#00f5ff_1px,transparent_1px)] [background-size:24px_24px]"></div>
+<div class="absolute -top-32 -left-32 w-96 h-96 bg-primary-container/10 rounded-full blur-3xl pointer-events-none"></div>
+<div class="absolute top-1/2 -right-40 w-[30rem] h-[30rem] bg-secondary-container/15 rounded-full blur-[100px] pointer-events-none"></div>
+<div class="relative max-w-7xl mx-auto flex flex-col gap-space-xl">
+<!-- Top Tactical Header Row -->
+<div class="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-space-md">
+<!-- System Badge -->
+<div class="inline-flex items-center gap-space-sm px-space-md py-space-xs rounded-full bg-surface-container-high shadow-md">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary-fixed animate-ping"></span>
+<span class="font-label-status text-label-status text-secondary">مُحرك الأمن السيبراني العربي v1.0.0</span>
+<span class="text-outline-variant font-code-snippet text-code-snippet">|</span>
+<span class="font-code-terminal text-code-terminal text-primary-fixed-dim uppercase">CyberShield Engine Matrix</span>
+</div>
+<!-- Live Telemetry Micro-Pills -->
+<div class="flex flex-wrap items-center gap-space-sm font-code-snippet text-code-snippet">
+<div class="flex items-center gap-space-xs px-space-sm py-space-xs rounded bg-surface-container text-on-surface">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container"></span>
+<span>CVE-FEED:</span>
+<span class="text-secondary font-bold" id="cve-count">2,841 نشط</span>
+</div>
+<div class="flex items-center gap-space-xs px-space-sm py-space-xs rounded bg-surface-container text-on-surface">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+<span>DOMAINS:</span>
+<span class="text-primary-fixed font-bold">27 تخصصاً دقيقاً</span>
+</div>
+<div class="flex items-center gap-space-xs px-space-sm py-space-xs rounded bg-surface-container text-on-surface">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary-fixed-dim"></span>
+<span>TOOLS:</span>
+<span class="text-tertiary font-bold">380+ أداة مؤكدة</span>
+</div>
+</div>
+</div>
+<!-- Main Asymmetric Hero Bento -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-stretch">
+<!-- Left 7 Cols: Typographic Statement & CTAs -->
+<div class="lg:col-span-7 flex flex-col justify-between bg-surface-container-low p-space-xl rounded-xl shadow-xl">
+<div class="flex flex-col gap-space-md">
+<div class="flex items-center gap-space-xs text-primary-container">
+<span class="material-symbols-outlined text-sm">terminal</span>
+<span class="font-label-caps text-label-caps uppercase tracking-wider">البوابة الوطنية التكتيكية للعمليات السيبرانية</span>
+</div>
+<h1 class="font-display-hero text-display-hero text-primary font-bold tracking-tight leading-tight">
+              المنصة العربية الشاملة لعلوم وهندسة
+              <span class="block text-primary-container drop-shadow-[0_0_15px_rgba(0,245,255,0.4)]">الأمن السيبراني الحديث</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl leading-relaxed">
+              استكشف 27 تخصصاً دقيقاً، مئات الأدوات الهجومية والدفاعية، نماذج معماريات قواعد بيانات SQL متقدمة، ومسارات الشهادات المعتمدة دولياً، مصاغة بأعلى المعايير التكتيكية للبيئات الحساسة.
+            </p>
+</div>
+<!-- CTAs & Fast Action Group -->
+<div class="pt-space-lg flex flex-wrap items-center gap-space-md">
+<a class="px-space-lg py-space-md rounded bg-primary-container text-on-primary-container font-headline-sm text-headline-sm font-bold flex items-center gap-space-sm shadow-[0_0_20px_rgba(0,245,255,0.35)] hover:shadow-[0_0_28px_rgba(0,245,255,0.6)] transition-all" href="#matrix-section">
+<span>استكشف التخصصات الـ 27</span>
+<span class="material-symbols-outlined font-bold rotate-180">arrow_forward</span>
+</a>
+<button class="px-space-md py-space-md rounded bg-surface-container-high text-primary-fixed-dim hover:text-primary font-body-md text-body-md flex items-center gap-space-xs hover:bg-surface-bright transition-colors shadow-sm" onclick="scrollToTerminal()">
+<span class="material-symbols-outlined text-secondary">code_blocks</span>
+<span>مكتبة الأوامر الفورية</span>
+</button>
+<button class="px-space-md py-space-md rounded bg-surface-container-highest text-on-surface hover:text-primary font-body-md text-body-md flex items-center gap-space-xs transition-colors" onclick="openSqlPreview()">
+<span class="material-symbols-outlined text-primary-fixed">database</span>
+<span>تنزيل سكريبتات SQL</span>
+</button>
+</div>
+<!-- Subtext Micro-Guarantee -->
+<div class="pt-space-md flex items-center gap-space-md font-code-snippet text-code-snippet text-outline">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-secondary text-sm">verified</span> 100% عربي أصيل</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-primary-container text-sm">shield</span> محاذاة أطر MITRE ATT&amp;CK</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-tertiary-fixed-dim text-sm">layers</span> تحديث مستمر 2025</span>
+</div>
+</div>
+<!-- Right 5 Cols: Live Terminal Threat Console Simulation -->
+<div class="lg:col-span-5 bg-surface-container-lowest p-space-md rounded-xl shadow-2xl flex flex-col justify-between overflow-hidden">
+<!-- Terminal Titlebar -->
+<div class="flex items-center justify-between pb-space-sm mb-space-sm bg-surface-container-lowest">
+<div class="flex items-center gap-space-xs">
+<span class="w-3 h-3 rounded-full bg-error-container"></span>
+<span class="w-3 h-3 rounded-full bg-surface-container-highest"></span>
+<span class="w-3 h-3 rounded-full bg-secondary-container"></span>
+<span class="font-code-terminal text-code-terminal text-on-surface-variant font-bold pr-space-xs" dir="ltr">root@cybershield-kernel:~#</span>
+</div>
+<span class="font-label-caps text-label-caps text-secondary uppercase bg-surface-container-low px-space-xs py-0.5 rounded">TELEMETRY LIVE</span>
+</div>
+<!-- Terminal Feed Body -->
+<div class="flex flex-col gap-space-xs font-code-terminal text-code-terminal text-on-surface" dir="ltr">
+<div class="text-outline-variant text-code-snippet">[+] Initializing CyberShield Distributed Threat Engine...</div>
+<div class="text-secondary">[OK] MITRE ATT&amp;CK Matrix v14.1 Synchronized (721 TTPs mapped)</div>
+<div class="text-primary-container">[INFO] 27 Security Domains Loaded: Defensive, Offensive &amp; Cloud.</div>
+<div class="text-tertiary-fixed-dim">[DB] Schema verified: SQL/PostgreSQL Relational Nodes Operational.</div>
+<div class="p-space-sm my-space-xs rounded bg-surface-container-low flex flex-col gap-space-xs">
+<div class="flex justify-between items-center text-code-snippet">
+<span class="text-error font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">warning</span> CRITICAL EXPLOIT DETECTED
+                </span>
+<span class="text-outline">CVE-2025-0142</span>
+</div>
+<div class="text-on-surface-variant text-code-snippet">Target: Distributed Microservices API Gateway</div>
+<div class="flex items-center justify-between text-code-snippet pt-space-xs text-outline">
+<span>SEVERITY: 9.8 CVSS</span>
+<span class="text-secondary">MITIGATION: PATCHED #CYB-99</span>
+</div>
+</div>
+<div class="flex items-center gap-space-xs text-primary-fixed-dim pt-space-xs">
+<span class="text-secondary">$</span>
+<span class="animate-pulse">cybershield --scan-domains --category=all --report=arabic</span>
+<span class="w-2 h-4 bg-primary-container animate-ping"></span>
+</div>
+</div>
+<!-- Bottom Telemetry Spark Indicator -->
+<div class="pt-space-md mt-space-md flex items-center justify-between bg-surface-container-low p-space-sm rounded">
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps text-outline">معدل سلامة الجدار الناري</span>
+<span class="font-headline-sm text-headline-sm text-secondary font-bold">99.98%</span>
+</div>
+<!-- Inline Mini Sparkline Chart -->
+<svg class="w-32 h-8 text-primary-container" fill="none" viewbox="0 0 100 24">
+<path d="M0 16 L15 14 L30 18 L45 8 L60 12 L75 4 L90 7 L100 2" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+<path d="M0 16 L15 14 L30 18 L45 8 L60 12 L75 4 L90 7 L100 2 L100 24 L0 24 Z" fill="currentColor" fill-opacity="0.1"></path>
+</svg>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Visual Strategic Featurettes -->
+<section class="w-full bg-surface-container-low py-space-lg px-gutter">
+<div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<!-- Card 1 -->
+<div class="p-space-lg rounded-xl bg-surface-container shadow-md flex items-start gap-space-md transition-all hover:bg-surface-container-high">
+<div class="p-space-sm rounded bg-surface-container-highest text-primary-container">
+<span class="material-symbols-outlined text-headline-md">hub</span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold">27 تخصصاً دقيقاً معيارياً</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">تغطية تامة لكافة مجالات الأمن السيبراني من العمليات الحمراء وحتى أمن الذكاء الاصطناعي والحوسبة السحابية.</p>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="p-space-lg rounded-xl bg-surface-container shadow-md flex items-start gap-space-md transition-all hover:bg-surface-container-high">
+<div class="p-space-sm rounded bg-surface-container-highest text-secondary">
+<span class="material-symbols-outlined text-headline-md">terminal</span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold">380+ أداة وأمر CLI موثق</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">أوامر اختبار وحماية جاهزة مع شرح المفاتيح والمتغيرات البرمجية باللغة العربية والإنجليزية بدقة متناهية.</p>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="p-space-lg rounded-xl bg-surface-container shadow-md flex items-start gap-space-md transition-all hover:bg-surface-container-high">
+<div class="p-space-sm rounded bg-surface-container-highest text-tertiary-fixed-dim">
+<span class="material-symbols-outlined text-headline-md">verified_user</span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold">مناهج CompTIA والشهادات</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">مسارات تأهيل لاجتياز Security+ وCySA+ وPentest+ ومختبرات تدريب عملية تحاكي سيناريوهات الهجمات الحقيقية.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 27 Domains Matrix Section with Filtering -->
+<section class="w-full bg-background py-space-xl px-gutter" id="matrix-section">
+<div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+<!-- Section Title & Dynamic Filter Bar -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md pb-space-sm">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs text-secondary">
+<span class="material-symbols-outlined text-sm">grid_view</span>
+<span class="font-label-caps text-label-caps uppercase">DOMAINS EXPLORATION MATRIX</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-primary font-bold">مستكشف التخصصات الأمنية الـ 27</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">اختر التخصص لاستعراض مسار العمل، أدوات الفريق، ومخططات الـ SQL التابعة له.</p>
+</div>
+<!-- Filter Chips Segmented Control -->
+<div class="flex flex-wrap items-center gap-space-xs p-1 rounded-lg bg-surface-container-low">
+<button class="domain-filter-btn px-space-md py-space-xs rounded font-body-sm text-body-sm font-semibold bg-surface-container-high text-primary-container shadow-sm transition-all" id="btn-all" onclick="filterDomains('all')">الكل (27)</button>
+<button class="domain-filter-btn px-space-md py-space-xs rounded font-body-sm text-body-sm font-semibold text-on-surface-variant hover:text-primary transition-all" id="btn-red" onclick="filterDomains('red')">هجومي و Red Team</button>
+<button class="domain-filter-btn px-space-md py-space-xs rounded font-body-sm text-body-sm font-semibold text-on-surface-variant hover:text-primary transition-all" id="btn-blue" onclick="filterDomains('blue')">دفاعي و SOC و DFIR</button>
+<button class="domain-filter-btn px-space-md py-space-xs rounded font-body-sm text-body-sm font-semibold text-on-surface-variant hover:text-primary transition-all" id="btn-cloud" onclick="filterDomains('cloud')">سحابي وهندسة نظم</button>
+<button class="domain-filter-btn px-space-md py-space-xs rounded font-body-sm text-body-sm font-semibold text-on-surface-variant hover:text-primary transition-all" id="btn-governance" onclick="filterDomains('governance')">حوكمة وشهادات</button>
+</div>
+</div>
+<!-- Domain Search Input -->
+<div class="relative w-full max-w-md">
+<input class="w-full bg-surface-container-low text-on-surface px-space-lg py-space-sm pr-10 rounded-lg font-body-md text-body-md outline-none focus:bg-surface-container transition-all" id="domain-search" oninput="searchDomains()" placeholder="ابحث باسم التخصص أو الأداة (مثال: Nmap, SOC, SCADA)..." type="text"/>
+<span class="material-symbols-outlined absolute right-3 top-2.5 text-outline">search</span>
+</div>
+<!-- 27 Domain Cards Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-space-md" id="domains-container">
+<!-- Domain 1: Red Team -->
+<div class="domain-card group bg-surface-container-low hover:bg-surface-container p-space-lg rounded-xl shadow-md transition-all flex flex-col justify-between" data-category="red" data-name="red team الفريق الأحمر واختبار الاختراق المتقدم metasploit cobalt strike nmap">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-code-terminal text-code-terminal text-error font-bold">01 / OFFENSIVE</span>
+<span class="px-space-xs py-0.5 rounded font-label-caps text-label-caps bg-error-container/40 text-error">RED TEAM</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-headline-md text-error">security_update_warning</span>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold">الفريق الأحمر واختبار الاختراق</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">محاكاة سيناريوهات الخصوم المتقدمة، واستغلال الثغرات، ومناورات كسر التحصينات.</p>
+<div class="flex flex-wrap gap-space-xs pt-space-xs font-code-snippet text-code-snippet">
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">Metasploit</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">Cobalt Strike</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">BloodHound</span>
+</div>
+</div>
+<div class="pt-space-md mt-space-md flex items-center justify-between text-body-sm text-outline">
+<span class="flex items-center gap-1 font-label-status text-label-status text-secondary"><span class="material-symbols-outlined text-sm">build</span> 28 أداة موثقة</span>
+<span class="text-primary-container group-hover:translate-x-[-4px] transition-transform">استعراض المسار ←</span>
+</div>
+</div>
+<!-- Domain 2: Blue Team -->
+<div class="domain-card group bg-surface-container-low hover:bg-surface-container p-space-lg rounded-xl shadow-md transition-all flex flex-col justify-between" data-category="blue" data-name="blue team الدفاع السيبراني والمراقبة الأمنية edr siem suricata snort">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-code-terminal text-code-terminal text-secondary font-bold">02 / DEFENSIVE</span>
+<span class="px-space-xs py-0.5 rounded font-label-caps text-label-caps bg-secondary-container/40 text-secondary">BLUE TEAM</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-headline-md text-secondary">shield</span>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold">الدفاع السيبراني والمراقبة الأمنية</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">تصميم ونشر استراتيجيات الحراسة، أنظمة EDR، وحصون كشف التسلل والوقاية.</p>
+<div class="flex flex-wrap gap-space-xs pt-space-xs font-code-snippet text-code-snippet">
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">Wazuh EDR</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">Suricata</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">Zeek</span>
+</div>
+</div>
+<div class="pt-space-md mt-space-md flex items-center justify-between text-body-sm text-outline">
+<span class="flex items-center gap-1 font-label-status text-label-status text-secondary"><span class="material-symbols-outlined text-sm">build</span> 22 أداة موثقة</span>
+<span class="text-primary-container group-hover:translate-x-[-4px] transition-transform">استعراض المسار ←</span>
+</div>
+</div>
+<!-- Domain 3: Purple Teaming -->
+<div class="domain-card group bg-surface-container-low hover:bg-surface-container p-space-lg rounded-xl shadow-md transition-all flex flex-col justify-between" data-category="red" data-name="purple teaming التنسيق الهجومي الدفاعي المشترك caldera vector">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-code-terminal text-code-terminal text-tertiary-fixed-dim font-bold">03 / HYBRID</span>
+<span class="px-space-xs py-0.5 rounded font-label-caps text-label-caps bg-tertiary-container/20 text-tertiary-fixed-dim">PURPLE TEAM</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-headline-md text-tertiary-fixed-dim">sync_alt</span>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold">الفريق البنفسجي والتعاون المشترك</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">دمج قدرات الهجوم والدفاع لتقييم كفاءة التنبيهات وسد فجوات الكشف اللحظي.</p>
+<div class="flex flex-wrap gap-space-xs pt-space-xs font-code-snippet text-code-snippet">
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">MITRE Caldera</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">VECTR</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">Atomic Red</span>
+</div>
+</div>
+<div class="pt-space-md mt-space-md flex items-center justify-between text-body-sm text-outline">
+<span class="flex items-center gap-1 font-label-status text-label-status text-secondary"><span class="material-symbols-outlined text-sm">build</span> 16 أداة موثقة</span>
+<span class="text-primary-container group-hover:translate-x-[-4px] transition-transform">استعراض المسار ←</span>
+</div>
+</div>
+<!-- Domain 4: Bug Bounty -->
+<div class="domain-card group bg-surface-container-low hover:bg-surface-container p-space-lg rounded-xl shadow-md transition-all flex flex-col justify-between" data-category="red" data-name="bug bounty صيد الثغرات البرمجية والجوائز burp suite ffuf nuclei">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-code-terminal text-code-terminal text-primary-container font-bold">04 / RECON</span>
+<span class="px-space-xs py-0.5 rounded font-label-caps text-label-caps bg-surface-container-highest text-primary-fixed">HUNTER</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-headline-md text-primary-container">pest_control</span>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold">صيد الثغرات البرمجية (Bug Bounty)</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">استراتيجيات البحث الاستطلاعي المتقدم واكتشاف الثغرات في برامج المكافآت العالمية.</p>
+<div class="flex flex-wrap gap-space-xs pt-space-xs font-code-snippet text-code-snippet">
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">Nuclei</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">ffuf</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">Sublist3r</span>
+</div>
+</div>
+<div class="pt-space-md mt-space-md flex items-center justify-between text-body-sm text-outline">
+<span class="flex items-center gap-1 font-label-status text-label-status text-secondary"><span class="material-symbols-outlined text-sm">build</span> 24 أداة موثقة</span>
+<span class="text-primary-container group-hover:translate-x-[-4px] transition-transform">استعراض المسار ←</span>
+</div>
+</div>
+<!-- Domain 5: Web Security -->
+<div class="domain-card group bg-surface-container-low hover:bg-surface-container p-space-lg rounded-xl shadow-md transition-all flex flex-col justify-between" data-category="red" data-name="web security أمن تطبيقات الويب وفحص ثغرات owasp burp zap sqlmap">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-code-terminal text-code-terminal text-primary-container font-bold">05 / APP-SEC</span>
+<span class="px-space-xs py-0.5 rounded font-label-caps text-label-caps bg-surface-container-highest text-primary-container">OWASP TOP 10</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-headline-md text-primary-container">language</span>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold">أمن تطبيقات الويب (Web AppSec)</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">تحليل وحماية تطبيقات الويب من ثغرات الحقن، XSS، والكسر الأمني لمنطق الأعمال.</p>
+<div class="flex flex-wrap gap-space-xs pt-space-xs font-code-snippet text-code-snippet">
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">Burp Suite Pro</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">OWASP ZAP</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">SQLMap</span>
+</div>
+</div>
+<div class="pt-space-md mt-space-md flex items-center justify-between text-body-sm text-outline">
+<span class="flex items-center gap-1 font-label-status text-label-status text-secondary"><span class="material-symbols-outlined text-sm">build</span> 30 أداة موثقة</span>
+<span class="text-primary-container group-hover:translate-x-[-4px] transition-transform">استعراض المسار ←</span>
+</div>
+</div>
+<!-- Domain 6: DFIR -->
+<div class="domain-card group bg-surface-container-low hover:bg-surface-container p-space-lg rounded-xl shadow-md transition-all flex flex-col justify-between" data-category="blue" data-name="dfir التحقيق الجنائي الرقمي والاستجابة للحوادث volatility autopsy sleuthkit">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-code-terminal text-code-terminal text-secondary font-bold">06 / FORENSICS</span>
+<span class="px-space-xs py-0.5 rounded font-label-caps text-label-caps bg-secondary-container/40 text-secondary">IR &amp; DFIR</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-headline-md text-secondary">fingerprint</span>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold">التحقيق الجنائي الرقمي والاستجابة</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">استخراج الأدلة الرقمية، تحليل الذاكرة الحية، وتتبع آثار المخترقين بعد الحادثة.</p>
+<div class="flex flex-wrap gap-space-xs pt-space-xs font-code-snippet text-code-snippet">
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">Volatility 3</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">Autopsy</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">KAPE</span>
+</div>
+</div>
+<div class="pt-space-md mt-space-md flex items-center justify-between text-body-sm text-outline">
+<span class="flex items-center gap-1 font-label-status text-label-status text-secondary"><span class="material-symbols-outlined text-sm">build</span> 19 أداة موثقة</span>
+<span class="text-primary-container group-hover:translate-x-[-4px] transition-transform">استعراض المسار ←</span>
+</div>
+</div>
+<!-- Domain 7: SOC -->
+<div class="domain-card group bg-surface-container-low hover:bg-surface-container p-space-lg rounded-xl shadow-md transition-all flex flex-col justify-between" data-category="blue" data-name="soc مركز العمليات الأمنية والتحليل الأمني splunk qradar elastic">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-code-terminal text-code-terminal text-secondary font-bold">07 / OPERATIONS</span>
+<span class="px-space-xs py-0.5 rounded font-label-caps text-label-caps bg-secondary-container/40 text-secondary">SOC L1/L2/L3</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-headline-md text-secondary">monitoring</span>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold">مركز العمليات الأمنية (SOC)</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">فرز التنبيهات الأمنية، هندسة السجلات SIEM، وأتمتة إجراءات الاستجابة SOAR.</p>
+<div class="flex flex-wrap gap-space-xs pt-space-xs font-code-snippet text-code-snippet">
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">Splunk SIEM</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">Elastic SIEM</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">TheHive</span>
+</div>
+</div>
+<div class="pt-space-md mt-space-md flex items-center justify-between text-body-sm text-outline">
+<span class="flex items-center gap-1 font-label-status text-label-status text-secondary"><span class="material-symbols-outlined text-sm">build</span> 26 أداة موثقة</span>
+<span class="text-primary-container group-hover:translate-x-[-4px] transition-transform">استعراض المسار ←</span>
+</div>
+</div>
+<!-- Domain 8: OSINT -->
+<div class="domain-card group bg-surface-container-low hover:bg-surface-container p-space-lg rounded-xl shadow-md transition-all flex flex-col justify-between" data-category="red" data-name="osint استخبارات المصادر المفتوحة وجمع المعلومات maltego spiderfoot shodan">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-code-terminal text-code-terminal text-primary-container font-bold">08 / INTELLIGENCE</span>
+<span class="px-space-xs py-0.5 rounded font-label-caps text-label-caps bg-surface-container-highest text-primary-fixed">OSINT</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-headline-md text-primary-container">travel_explore</span>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold">استخبارات المصادر المفتوحة (OSINT)</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">استطلاع ورسم خرائط الأهداف، تحليل بيانات الشبكات الاجتماعية، واكتشاف الأصول.</p>
+<div class="flex flex-wrap gap-space-xs pt-space-xs font-code-snippet text-code-snippet">
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">Maltego</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">Spiderfoot</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">Shodan CLI</span>
+</div>
+</div>
+<div class="pt-space-md mt-space-md flex items-center justify-between text-body-sm text-outline">
+<span class="flex items-center gap-1 font-label-status text-label-status text-secondary"><span class="material-symbols-outlined text-sm">build</span> 21 أداة موثقة</span>
+<span class="text-primary-container group-hover:translate-x-[-4px] transition-transform">استعراض المسار ←</span>
+</div>
+</div>
+<!-- Domain 9: Exploit Development -->
+<div class="domain-card group bg-surface-container-low hover:bg-surface-container p-space-lg rounded-xl shadow-md transition-all flex flex-col justify-between" data-category="red" data-name="exploit development تطوير الثغرات والهندسة العكسية ghidra ida gdb pwntools">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-code-terminal text-code-terminal text-error font-bold">09 / CORE-ENG</span>
+<span class="px-space-xs py-0.5 rounded font-label-caps text-label-caps bg-error-container/40 text-error">BINARY EXP</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-headline-md text-error">developer_mode_tv</span>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold">تطوير الثغرات والهندسة العكسية</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">تفكيك الملفات التنفيذية، استغلال ثغرات فيضان الذاكرة، وبناء أدوات الـ Shellcode.</p>
+<div class="flex flex-wrap gap-space-xs pt-space-xs font-code-snippet text-code-snippet">
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">Ghidra</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">Pwntools</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">GDB-GEF</span>
+</div>
+</div>
+<div class="pt-space-md mt-space-md flex items-center justify-between text-body-sm text-outline">
+<span class="flex items-center gap-1 font-label-status text-label-status text-secondary"><span class="material-symbols-outlined text-sm">build</span> 14 أداة موثقة</span>
+<span class="text-primary-container group-hover:translate-x-[-4px] transition-transform">استعراض المسار ←</span>
+</div>
+</div>
+<!-- Domain 10: Malware Analysis -->
+<div class="domain-card group bg-surface-container-low hover:bg-surface-container p-space-lg rounded-xl shadow-md transition-all flex flex-col justify-between" data-category="blue" data-name="malware analysis تحليل البرمجيات الخبيثة وسلوكها cuckoo yara anyrun">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-code-terminal text-code-terminal text-secondary font-bold">10 / ANALYSIS</span>
+<span class="px-space-xs py-0.5 rounded font-label-caps text-label-caps bg-secondary-container/40 text-secondary">MALWARE LAB</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-headline-md text-secondary">coronavirus</span>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold">تحليل البرمجيات الخبيثة (Malware)</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">فحص ديناميكي وثابت للملفات المشبوهة، تشريح سلوك التهديدات، وكتابة قواعد YARA.</p>
+<div class="flex flex-wrap gap-space-xs pt-space-xs font-code-snippet text-code-snippet">
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">Cuckoo Sandbox</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">YARA Rules</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">x64dbg</span>
+</div>
+</div>
+<div class="pt-space-md mt-space-md flex items-center justify-between text-body-sm text-outline">
+<span class="flex items-center gap-1 font-label-status text-label-status text-secondary"><span class="material-symbols-outlined text-sm">build</span> 17 أداة موثقة</span>
+<span class="text-primary-container group-hover:translate-x-[-4px] transition-transform">استعراض المسار ←</span>
+</div>
+</div>
+<!-- Domain 11: Threat Intelligence -->
+<div class="domain-card group bg-surface-container-low hover:bg-surface-container p-space-lg rounded-xl shadow-md transition-all flex flex-col justify-between" data-category="blue" data-name="threat intelligence استخبارات التهديدات السيبرانية cti misp opencti">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-code-terminal text-code-terminal text-secondary font-bold">11 / CTI FEED</span>
+<span class="px-space-xs py-0.5 rounded font-label-caps text-label-caps bg-secondary-container/40 text-secondary">THREAT INTEL</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-headline-md text-secondary">radar</span>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold">استخبارات التهديدات السيبرانية (CTI)</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">تتبع جهات التهديد المتقدمة (APTs)، ربط مؤشرات الاختراق (IoCs)، ونشر منصات MISP.</p>
+<div class="flex flex-wrap gap-space-xs pt-space-xs font-code-snippet text-code-snippet">
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">OpenCTI</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">MISP Platform</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">STIX / TAXII</span>
+</div>
+</div>
+<div class="pt-space-md mt-space-md flex items-center justify-between text-body-sm text-outline">
+<span class="flex items-center gap-1 font-label-status text-label-status text-secondary"><span class="material-symbols-outlined text-sm">build</span> 15 أداة موثقة</span>
+<span class="text-primary-container group-hover:translate-x-[-4px] transition-transform">استعراض المسار ←</span>
+</div>
+</div>
+<!-- Domain 12: Compliance -->
+<div class="domain-card group bg-surface-container-low hover:bg-surface-container p-space-lg rounded-xl shadow-md transition-all flex flex-col justify-between" data-category="governance" data-name="compliance الامتثال والتشريعات ومعايير iso nca grc audit">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-code-terminal text-code-terminal text-tertiary-fixed-dim font-bold">12 / GOV-REG</span>
+<span class="px-space-xs py-0.5 rounded font-label-caps text-label-caps bg-tertiary-container/20 text-tertiary-fixed-dim">COMPLIANCE</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-headline-md text-tertiary-fixed-dim">policy</span>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold">الامتثال والتشريعات الوطنية (GRC)</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">تطبيق ضوابط الهيئة الوطنية للأمن السيبراني (NCA ECC)، وISO 27001، وتدقيق الامتثال.</p>
+<div class="flex flex-wrap gap-space-xs pt-space-xs font-code-snippet text-code-snippet">
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">NCA Toolkit</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">Eramba GRC</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">AuditScripts</span>
+</div>
+</div>
+<div class="pt-space-md mt-space-md flex items-center justify-between text-body-sm text-outline">
+<span class="flex items-center gap-1 font-label-status text-label-status text-secondary"><span class="material-symbols-outlined text-sm">build</span> 12 إطاراً موثقاً</span>
+<span class="text-primary-container group-hover:translate-x-[-4px] transition-transform">استعراض المسار ←</span>
+</div>
+</div>
+<!-- Domain 13: AI Security -->
+<div class="domain-card group bg-surface-container-low hover:bg-surface-container p-space-lg rounded-xl shadow-md transition-all flex flex-col justify-between" data-category="cloud" data-name="ai security أمن الذكاء الاصطناعي ونماذج llm prompt injection adversarial">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-code-terminal text-code-terminal text-primary-container font-bold">13 / NEXT-GEN</span>
+<span class="px-space-xs py-0.5 rounded font-label-caps text-label-caps bg-surface-container-highest text-primary-container">AI &amp; LLM SEC</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-headline-md text-primary-container">psychology</span>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold">أمن نماذج الذكاء الاصطناعي (AI Sec)</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">حماية الـ LLMs من هجمات حقن الأوامر التوليدية، تسميم البيانات، وسرقة النماذج.</p>
+<div class="flex flex-wrap gap-space-xs pt-space-xs font-code-snippet text-code-snippet">
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">Garak LLM</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">Promptfoo</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">Bimini</span>
+</div>
+</div>
+<div class="pt-space-md mt-space-md flex items-center justify-between text-body-sm text-outline">
+<span class="flex items-center gap-1 font-label-status text-label-status text-secondary"><span class="material-symbols-outlined text-sm">build</span> 11 أداة موثقة</span>
+<span class="text-primary-container group-hover:translate-x-[-4px] transition-transform">استعراض المسار ←</span>
+</div>
+</div>
+<!-- Domain 14: Kubernetes & Cloud -->
+<div class="domain-card group bg-surface-container-low hover:bg-surface-container p-space-lg rounded-xl shadow-md transition-all flex flex-col justify-between" data-category="cloud" data-name="kubernetes cloud أمن الحوسبة السحابية والحاويات k8s docker aws azure">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-code-terminal text-code-terminal text-primary-container font-bold">14 / CLOUD</span>
+<span class="px-space-xs py-0.5 rounded font-label-caps text-label-caps bg-surface-container-highest text-primary-fixed">K8S / CLOUD</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-headline-md text-primary-container">cloud_sync</span>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold">أمن السحابة والحاويات (K8s &amp; Cloud)</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">تأمين عناقيد Kubernetes، إدارة الصلاحيات السحابية IAM، وفحص تكوينات AWS/Azure.</p>
+<div class="flex flex-wrap gap-space-xs pt-space-xs font-code-snippet text-code-snippet">
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">Kube-bench</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">Prowler</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">Trivy</span>
+</div>
+</div>
+<div class="pt-space-md mt-space-md flex items-center justify-between text-body-sm text-outline">
+<span class="flex items-center gap-1 font-label-status text-label-status text-secondary"><span class="material-symbols-outlined text-sm">build</span> 25 أداة موثقة</span>
+<span class="text-primary-container group-hover:translate-x-[-4px] transition-transform">استعراض المسار ←</span>
+</div>
+</div>
+<!-- Domain 15: SCADA / ICS -->
+<div class="domain-card group bg-surface-container-low hover:bg-surface-container p-space-lg rounded-xl shadow-md transition-all flex flex-col justify-between" data-category="blue" data-name="scada ics أمن الأنظمة الصناعية والبنية التحتية plc modbus ot">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-code-terminal text-code-terminal text-error font-bold">15 / INFRA-CRIT</span>
+<span class="px-space-xs py-0.5 rounded font-label-caps text-label-caps bg-error-container/40 text-error">OT / SCADA</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-headline-md text-error">precision_manufacturing</span>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold">أمن الأنظمة الصناعية والبنى الحساسة</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">حماية شبكات الـ OT، بروتوكولات Modbus وDNP3، ومحطات معالجة الطاقة والمياه.</p>
+<div class="flex flex-wrap gap-space-xs pt-space-xs font-code-snippet text-code-snippet">
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">Modbus-cli</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">GrassMarlin</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">Scada-LTS</span>
+</div>
+</div>
+<div class="pt-space-md mt-space-md flex items-center justify-between text-body-sm text-outline">
+<span class="flex items-center gap-1 font-label-status text-label-status text-secondary"><span class="material-symbols-outlined text-sm">build</span> 13 أداة موثقة</span>
+<span class="text-primary-container group-hover:translate-x-[-4px] transition-transform">استعراض المسار ←</span>
+</div>
+</div>
+<!-- Domain 16: Drone Security -->
+<div class="domain-card group bg-surface-container-low hover:bg-surface-container p-space-lg rounded-xl shadow-md transition-all flex flex-col justify-between" data-category="red" data-name="drone security أمن الطائرات المسيرة والاتصالات اللاسلكية rf sdr jammer">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-code-terminal text-code-terminal text-secondary font-bold">16 / RF &amp; AIR</span>
+<span class="px-space-xs py-0.5 rounded font-label-caps text-label-caps bg-secondary-container/40 text-secondary">UAV SEC</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-headline-md text-secondary">flight</span>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold">أمن المسيرات والترددات اللاسلكية</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">تحليل بروتوكولات تحكم الطائرات بدون طيار، اعتراض إشارات الـ RF، وفحص الـ Telemetry.</p>
+<div class="flex flex-wrap gap-space-xs pt-space-xs font-code-snippet text-code-snippet">
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">GNU Radio</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">HackRF One</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">URH</span>
+</div>
+</div>
+<div class="pt-space-md mt-space-md flex items-center justify-between text-body-sm text-outline">
+<span class="flex items-center gap-1 font-label-status text-label-status text-secondary"><span class="material-symbols-outlined text-sm">build</span> 10 أدوات موثقة</span>
+<span class="text-primary-container group-hover:translate-x-[-4px] transition-transform">استعراض المسار ←</span>
+</div>
+</div>
+<!-- Domain 17: DevSecOps -->
+<div class="domain-card group bg-surface-container-low hover:bg-surface-container p-space-lg rounded-xl shadow-md transition-all flex flex-col justify-between" data-category="cloud" data-name="devsecops دمج الأمان في دورة حياة التطوير ci cd pipeline sast dast">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-code-terminal text-code-terminal text-primary-container font-bold">17 / PIPELINE</span>
+<span class="px-space-xs py-0.5 rounded font-label-caps text-label-caps bg-surface-container-highest text-primary-fixed">DEVSECOPS</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-headline-md text-primary-container">all_inclusive</span>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold">عمليات التطوير الأمنية (DevSecOps)</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">أتمتة الفحص الأمني SAST/DAST في مسارات CI/CD، وإدارة أسرار البرمجيات والحاويات.</p>
+<div class="flex flex-wrap gap-space-xs pt-space-xs font-code-snippet text-code-snippet">
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">Semgrep</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">GitGuardian</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">SonarQube</span>
+</div>
+</div>
+<div class="pt-space-md mt-space-md flex items-center justify-between text-body-sm text-outline">
+<span class="flex items-center gap-1 font-label-status text-label-status text-secondary"><span class="material-symbols-outlined text-sm">build</span> 20 أداة موثقة</span>
+<span class="text-primary-container group-hover:translate-x-[-4px] transition-transform">استعراض المسار ←</span>
+</div>
+</div>
+<!-- Domain 18: Hardware Hacking -->
+<div class="domain-card group bg-surface-container-low hover:bg-surface-container p-space-lg rounded-xl shadow-md transition-all flex flex-col justify-between" data-category="red" data-name="hardware hacking اختراق العتاد والأجهزة المدمجة iot jtag uart buspirate">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-code-terminal text-code-terminal text-error font-bold">18 / EMBEDDED</span>
+<span class="px-space-xs py-0.5 rounded font-label-caps text-label-caps bg-error-container/40 text-error">HARDWARE</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-headline-md text-error">memory</span>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold">اختراق العتاد وأجهزة إنترنت الأشياء</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">الاتصال عبر منافذ UART وJTAG، استخراج وتعديل البرمجيات الثابتة للرقاقات (Firmware).</p>
+<div class="flex flex-wrap gap-space-xs pt-space-xs font-code-snippet text-code-snippet">
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">Bus Pirate</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">Binwalk</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">Saleae Logic</span>
+</div>
+</div>
+<div class="pt-space-md mt-space-md flex items-center justify-between text-body-sm text-outline">
+<span class="flex items-center gap-1 font-label-status text-label-status text-secondary"><span class="material-symbols-outlined text-sm">build</span> 12 أداة موثقة</span>
+<span class="text-primary-container group-hover:translate-x-[-4px] transition-transform">استعراض المسار ←</span>
+</div>
+</div>
+<!-- Domain 19: Network Automation -->
+<div class="domain-card group bg-surface-container-low hover:bg-surface-container p-space-lg rounded-xl shadow-md transition-all flex flex-col justify-between" data-category="cloud" data-name="network automation أتمتة الشبكات python ansible netmiko nornir">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-code-terminal text-code-terminal text-secondary font-bold">19 / AUTOMATION</span>
+<span class="px-space-xs py-0.5 rounded font-label-caps text-label-caps bg-secondary-container/40 text-secondary">NET-AUTO</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-headline-md text-secondary">alt_route</span>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold">أتمتة الشبكات الدفاعية (Automation)</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">إدارة وتحديث تكوينات الراوترات وجدران الحماية برمجياً باستخدام نصوص بايثون وAnsible.</p>
+<div class="flex flex-wrap gap-space-xs pt-space-xs font-code-snippet text-code-snippet">
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">Netmiko</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">Ansible Core</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">NAPALM</span>
+</div>
+</div>
+<div class="pt-space-md mt-space-md flex items-center justify-between text-body-sm text-outline">
+<span class="flex items-center gap-1 font-label-status text-label-status text-secondary"><span class="material-symbols-outlined text-sm">build</span> 14 مكتبة وأداة</span>
+<span class="text-primary-container group-hover:translate-x-[-4px] transition-transform">استعراض المسار ←</span>
+</div>
+</div>
+<!-- Domain 20: Database Engineering -->
+<div class="domain-card group bg-surface-container-low hover:bg-surface-container p-space-lg rounded-xl shadow-md transition-all flex flex-col justify-between" data-category="cloud" data-name="database engineering هندسة قواعد البيانات وحماية الـ sql postgresql rbac audit">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-code-terminal text-code-terminal text-primary-container font-bold">20 / DATA-TIER</span>
+<span class="px-space-xs py-0.5 rounded font-label-caps text-label-caps bg-surface-container-highest text-primary-fixed">SQL SEC</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-headline-md text-primary-container">database</span>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold">هندسة قواعد البيانات وأمن الـ SQL</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">تأمين محركات PostgreSQL، التشفير الشفاف TDE، تدقيق العمليات وتطبيق صلاحيات RBAC.</p>
+<div class="flex flex-wrap gap-space-xs pt-space-xs font-code-snippet text-code-snippet">
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">pg_audit</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">SQLCheck</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">Vault Secrets</span>
+</div>
+</div>
+<div class="pt-space-md mt-space-md flex items-center justify-between text-body-sm text-outline">
+<span class="flex items-center gap-1 font-label-status text-label-status text-secondary"><span class="material-symbols-outlined text-sm">build</span> 15 أداة ومعيار</span>
+<span class="text-primary-container group-hover:translate-x-[-4px] transition-transform">استعراض المسار ←</span>
+</div>
+</div>
+<!-- Domain 21: CompTIA Curricula -->
+<div class="domain-card group bg-surface-container-low hover:bg-surface-container p-space-lg rounded-xl shadow-md transition-all flex flex-col justify-between" data-category="governance" data-name="comptia curricula المناهج والشهادات العالمية security+ cysa+ pentest+ casp">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-code-terminal text-code-terminal text-tertiary-fixed-dim font-bold">21 / ACADEMIC</span>
+<span class="px-space-xs py-0.5 rounded font-label-caps text-label-caps bg-tertiary-container/20 text-tertiary-fixed-dim">COMPTIA</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-headline-md text-tertiary-fixed-dim">school</span>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold">مسارات CompTIA الأمنية العالمية</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">خرائط ومختبرات تدريبية متخصصة لشهادات Security+ وCySA+ وPenTest+ الاحترافية.</p>
+<div class="flex flex-wrap gap-space-xs pt-space-xs font-code-snippet text-code-snippet">
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">Sec+ SY0-701</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">CySA+ CS0-003</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">PenTest+</span>
+</div>
+</div>
+<div class="pt-space-md mt-space-md flex items-center justify-between text-body-sm text-outline">
+<span class="flex items-center gap-1 font-label-status text-label-status text-secondary"><span class="material-symbols-outlined text-sm">build</span> 4 مسارات معتمدة</span>
+<span class="text-primary-container group-hover:translate-x-[-4px] transition-transform">استعراض المسار ←</span>
+</div>
+</div>
+<!-- Domain 22: VoIP Administration -->
+<div class="domain-card group bg-surface-container-low hover:bg-surface-container p-space-lg rounded-xl shadow-md transition-all flex flex-col justify-between" data-category="blue" data-name="voip administration إدارة وأمن الاتصالات الصوتية asterisk sip rtp">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-code-terminal text-code-terminal text-secondary font-bold">22 / TELECOM</span>
+<span class="px-space-xs py-0.5 rounded font-label-caps text-label-caps bg-secondary-container/40 text-secondary">VOIP &amp; SIP</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-headline-md text-secondary">support_agent</span>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold">أمن وإدارة الاتصالات الصوتية (VoIP)</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">حماية بروتوكولات SIP/RTP من هجمات التجسس وانتحال الهوية والـ Toll Fraud.</p>
+<div class="flex flex-wrap gap-space-xs pt-space-xs font-code-snippet text-code-snippet">
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">SIPp</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">SIPVicious</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">Asterisk PBX</span>
+</div>
+</div>
+<div class="pt-space-md mt-space-md flex items-center justify-between text-body-sm text-outline">
+<span class="flex items-center gap-1 font-label-status text-label-status text-secondary"><span class="material-symbols-outlined text-sm">build</span> 9 أدوات موثقة</span>
+<span class="text-primary-container group-hover:translate-x-[-4px] transition-transform">استعراض المسار ←</span>
+</div>
+</div>
+<!-- Domain 23: Security Management -->
+<div class="domain-card group bg-surface-container-low hover:bg-surface-container p-space-lg rounded-xl shadow-md transition-all flex flex-col justify-between" data-category="governance" data-name="security management إدارة أمن المعلومات والحوكمة cism cissp ciso">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-code-terminal text-code-terminal text-tertiary-fixed-dim font-bold">23 / LEADERSHIP</span>
+<span class="px-space-xs py-0.5 rounded font-label-caps text-label-caps bg-tertiary-container/20 text-tertiary-fixed-dim">CISO &amp; GOV</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-headline-md text-tertiary-fixed-dim">admin_panel_settings</span>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold">إدارة أمن المعلومات والقيادة (CISO)</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">بناء استراتيجيات الصمود السيبراني، إدارة المخاطر المؤسسية ومواءمة CISSP/CISM.</p>
+<div class="flex flex-wrap gap-space-xs pt-space-xs font-code-snippet text-code-snippet">
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">RiskLens</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">FAIR Model</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">NIST CSF</span>
+</div>
+</div>
+<div class="pt-space-md mt-space-md flex items-center justify-between text-body-sm text-outline">
+<span class="flex items-center gap-1 font-label-status text-label-status text-secondary"><span class="material-symbols-outlined text-sm">build</span> 11 معياراً قيادياً</span>
+<span class="text-primary-container group-hover:translate-x-[-4px] transition-transform">استعراض المسار ←</span>
+</div>
+</div>
+<!-- Domain 24: Operating Systems Security -->
+<div class="domain-card group bg-surface-container-low hover:bg-surface-container p-space-lg rounded-xl shadow-md transition-all flex flex-col justify-between" data-category="cloud" data-name="operating systems security أمن وتصليد أنظمة linux windows hardening sysinternals">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-code-terminal text-code-terminal text-primary-container font-bold">24 / SYSTEM-HARD</span>
+<span class="px-space-xs py-0.5 rounded font-label-caps text-label-caps bg-surface-container-highest text-primary-fixed">OS SEC</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-headline-md text-primary-container">laptop_windows</span>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold">أمن وتصليد أنظمة التشغيل (OS Hardening)</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">تأمين بيئات Linux Server وWindows AD، وتطبيق معايير CIS Benchmarks وتدقيق النواة.</p>
+<div class="flex flex-wrap gap-space-xs pt-space-xs font-code-snippet text-code-snippet">
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">Lynis</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">Sysinternals</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">HardeningKitty</span>
+</div>
+</div>
+<div class="pt-space-md mt-space-md flex items-center justify-between text-body-sm text-outline">
+<span class="flex items-center gap-1 font-label-status text-label-status text-secondary"><span class="material-symbols-outlined text-sm">build</span> 23 أداة وتكوين</span>
+<span class="text-primary-container group-hover:translate-x-[-4px] transition-transform">استعراض المسار ←</span>
+</div>
+</div>
+<!-- Domain 25: Network Engineering -->
+<div class="domain-card group bg-surface-container-low hover:bg-surface-container p-space-lg rounded-xl shadow-md transition-all flex flex-col justify-between" data-category="blue" data-name="network engineering هندسة الشبكات الدفاعية والبروتوكولات wireshark tcpdump bgp">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-code-terminal text-code-terminal text-secondary font-bold">25 / NET-DEFENSE</span>
+<span class="px-space-xs py-0.5 rounded font-label-caps text-label-caps bg-secondary-container/40 text-secondary">NETWORKS</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-headline-md text-secondary">lan</span>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold">هندسة الشبكات الدفاعية والبروتوكولات</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">عزل المناطق الأمنية (Segmentation)، فحص حزم الـ PCAP، وتأمين بروتوكول BGP.</p>
+<div class="flex flex-wrap gap-space-xs pt-space-xs font-code-snippet text-code-snippet">
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">Wireshark</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">Tcpdump</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">Nmap Engine</span>
+</div>
+</div>
+<div class="pt-space-md mt-space-md flex items-center justify-between text-body-sm text-outline">
+<span class="flex items-center gap-1 font-label-status text-label-status text-secondary"><span class="material-symbols-outlined text-sm">build</span> 19 أداة شبكات</span>
+<span class="text-primary-container group-hover:translate-x-[-4px] transition-transform">استعراض المسار ←</span>
+</div>
+</div>
+<!-- Domain 26: Conferences & Events -->
+<div class="domain-card group bg-surface-container-low hover:bg-surface-container p-space-lg rounded-xl shadow-md transition-all flex flex-col justify-between" data-category="governance" data-name="conferences events مؤتمرات وفعاليات الأمن السيبراني blackhat defcon ctf">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-code-terminal text-code-terminal text-tertiary-fixed-dim font-bold">26 / COMMUNITY</span>
+<span class="px-space-xs py-0.5 rounded font-label-caps text-label-caps bg-tertiary-container/20 text-tertiary-fixed-dim">EVENTS</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-headline-md text-tertiary-fixed-dim">diversity_3</span>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold">المؤتمرات والمجتمعات السيبرانية</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">تغطية ملخصات Black Hat وDEF CON، ومنافسات التقاط العلم الإقليمية (CTF).</p>
+<div class="flex flex-wrap gap-space-xs pt-space-xs font-code-snippet text-code-snippet">
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">BlackHat Briefs</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">DEFCON Labs</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">CTF Hub</span>
+</div>
+</div>
+<div class="pt-space-md mt-space-md flex items-center justify-between text-body-sm text-outline">
+<span class="flex items-center gap-1 font-label-status text-label-status text-secondary"><span class="material-symbols-outlined text-sm">build</span> أجندة 2025</span>
+<span class="text-primary-container group-hover:translate-x-[-4px] transition-transform">استعراض المسار ←</span>
+</div>
+</div>
+<!-- Domain 27: General Hacking Resources -->
+<div class="domain-card group bg-surface-container-low hover:bg-surface-container p-space-lg rounded-xl shadow-md transition-all flex flex-col justify-between" data-category="red" data-name="general hacking resources المصادر العامة ومختبرات التدريب ctf htb thm cheatsheets">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-code-terminal text-code-terminal text-error font-bold">27 / REPO</span>
+<span class="px-space-xs py-0.5 rounded font-label-caps text-label-caps bg-error-container/40 text-error">CHEAT-SHEETS</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-headline-md text-error">auto_stories</span>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold">مستودع المراجع وجداول الاختصار</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">أكبر مرجع عربي لأوامر سطر الأوامر، حمولات الاختراق (Payloads)، ومختبرات الـ CTF.</p>
+<div class="flex flex-wrap gap-space-xs pt-space-xs font-code-snippet text-code-snippet">
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">PayloadsAllTheThings</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">SecLists</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-fixed">GTFOBins</span>
+</div>
+</div>
+<div class="pt-space-md mt-space-md flex items-center justify-between text-body-sm text-outline">
+<span class="flex items-center gap-1 font-label-status text-label-status text-secondary"><span class="material-symbols-outlined text-sm">build</span> 80+ مرجع</span>
+<span class="text-primary-container group-hover:translate-x-[-4px] transition-transform">استعراض المسار ←</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Live Quick Command Runner & SQL Architectural Teaser Section -->
+<section class="w-full bg-surface-container-lowest py-space-xl px-gutter" id="terminal-section">
+<div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+<!-- Headline & Subtitle -->
+<div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs text-primary-container">
+<span class="material-symbols-outlined text-sm">terminal</span>
+<span class="font-label-caps text-label-caps uppercase">INSTANT CLI RUNNER &amp; CHEAT-SHEET</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-primary font-bold">منفّذ الأوامر الفورية وتوليد السكريبتات</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">اختر أي سيناريو سيبراني لنسخ الأمر الجاهز، ومعرفة المفاتيح التكتيكية بالعربية.</p>
+</div>
+<div class="flex items-center gap-space-sm">
+<button class="px-space-md py-space-sm rounded bg-surface-container text-primary-fixed-dim hover:text-primary hover:bg-surface-container-high transition-colors font-code-terminal text-code-terminal flex items-center gap-space-xs" id="copy-btn" onclick="copyCurrentCommand()">
+<span class="material-symbols-outlined text-sm" id="copy-icon">content_copy</span>
+<span id="copy-text">نسخ الأمر</span>
+</button>
+</div>
+</div>
+<!-- Command Quick Runner Box -->
+<div class="p-space-lg rounded-xl bg-surface-container-low shadow-2xl flex flex-col gap-space-md">
+<!-- Command Selector Tabs -->
+<div class="flex flex-wrap gap-space-xs">
+<button class="preset-btn px-space-md py-space-xs rounded bg-surface-container-highest text-primary-fixed font-code-terminal text-code-terminal" id="preset-nmap" onclick="setCliPreset('nmap')">Nmap Stealth Scan</button>
+<button class="preset-btn px-space-md py-space-xs rounded bg-surface-container text-on-surface-variant hover:text-primary font-code-terminal text-code-terminal" id="preset-sqlmap" onclick="setCliPreset('sqlmap')">SQLMap Tamper Script</button>
+<button class="preset-btn px-space-md py-space-xs rounded bg-surface-container text-on-surface-variant hover:text-primary font-code-terminal text-code-terminal" id="preset-volatility" onclick="setCliPreset('volatility')">Volatility Memory Triage</button>
+<button class="preset-btn px-space-md py-space-xs rounded bg-surface-container text-on-surface-variant hover:text-primary font-code-terminal text-code-terminal" id="preset-k8s" onclick="setCliPreset('k8s')">K8s RBAC Audit</button>
+</div>
+<!-- Terminal Output View -->
+<div class="p-space-md rounded bg-surface-container-lowest flex flex-col gap-space-sm font-code-terminal text-code-terminal" dir="ltr">
+<div class="flex items-center justify-between text-code-snippet text-outline pb-space-xs">
+<span class="text-secondary font-body-sm text-body-sm font-semibold" dir="rtl" id="cmd-description-ar">فحص منافذ متقدم وخفي باستخدام تفادي جدار الحماية (Firewall Evasion)</span>
+<span class="text-primary-container">BASH / ZSH</span>
+</div>
+<div class="text-primary text-headline-sm overflow-x-auto py-space-xs" id="active-cli-command">
+<span class="text-secondary">sudo</span> nmap <span class="text-primary-container">-sS -Pn</span> <span class="text-tertiary-fixed-dim">-T4 -p 1-65535</span> <span class="text-secondary-fixed">--script=vuln</span> <span class="text-outline">192.168.1.0/24</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-sm pt-space-sm text-code-snippet">
+<div class="flex items-center gap-space-xs text-on-surface-variant">
+<span class="text-primary-container font-bold">-sS:</span>
+<span>SYN Stealth Scan خفي دون إكمال المصافحة الثلاثية</span>
+</div>
+<div class="flex items-center gap-space-xs text-on-surface-variant">
+<span class="text-tertiary-fixed-dim font-bold">--script=vuln:</span>
+<span>تفعيل محرك NSE للبحث عن الثغرات المعروفة</span>
+</div>
+<div class="flex items-center gap-space-xs text-on-surface-variant">
+<span class="text-secondary-fixed font-bold">-Pn:</span>
+<span>تخطي فحص الـ Ping وفحص الهدف مباشرة</span>
+</div>
+</div>
+</div>
+</div>
+<!-- SQL Database Schema Teaser Strip -->
+<div class="p-space-lg rounded-xl bg-surface-container shadow-lg flex flex-col lg:flex-row items-center justify-between gap-space-lg">
+<div class="flex items-start gap-space-md">
+<div class="p-space-md rounded bg-surface-container-highest text-primary-container">
+<span class="material-symbols-outlined text-headline-lg">schema</span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-caps text-label-caps text-secondary uppercase">SQL ARCHITECTURE ENGINE</span>
+<span class="px-space-xs py-0.5 rounded font-code-snippet text-code-snippet bg-surface-container-high text-outline">PostgreSQL 16.2</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary font-bold">مستودع مخططات قواعد البيانات والكيانات العلائقية</h3>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl">
+              تصفح جداول الـ SQL المهيكلة التي تربط الـ 27 تخصصاً مع مصفوفات MITRE ATT&amp;CK، جداول الأدوات والـ CVEs، وسجلات التهديدات في بيئة معيارية جاهزة للتحميل.
+            </p>
+</div>
+</div>
+<div class="flex flex-col sm:flex-row items-center gap-space-md shrink-0 w-full lg:w-auto">
+<a class="w-full sm:w-auto px-space-lg py-space-md rounded bg-surface-container-high text-primary font-headline-sm text-headline-sm font-bold flex items-center justify-center gap-space-xs hover:bg-surface-bright transition-colors" data-path="database-sql-architecture" href="/sql">
+<span class="material-symbols-outlined text-primary-container">table_view</span>
+<span>استعراض الـ SQL Schema</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive JavaScript Controller -->
+<script>
+    function filterDomains(category) {
+      const cards = document.querySelectorAll('.domain-card');
+      const buttons = document.querySelectorAll('.domain-filter-btn');
+
+      // Update button active states
+      buttons.forEach(btn => {
+        btn.classList.remove('bg-surface-container-high', 'text-primary-container');
+        btn.classList.add('text-on-surface-variant');
+      });
+
+      const activeBtn = document.getElementById('btn-' + category);
+      if (activeBtn) {
+        activeBtn.classList.remove('text-on-surface-variant');
+        activeBtn.classList.add('bg-surface-container-high', 'text-primary-container');
+      }
+
+      // Filter cards
+      cards.forEach(card => {
+        if (category === 'all' || card.getAttribute('data-category') === category) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    }
+
+    function searchDomains() {
+      const query = document.getElementById('domain-search').value.toLowerCase().trim();
+      const cards = document.querySelectorAll('.domain-card');
+
+      cards.forEach(card => {
+        const nameData = card.getAttribute('data-name') || '';
+        if (query === '' || nameData.toLowerCase().includes(query)) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    }
+
+    const commandPresets = {
+      nmap: {
+        raw: 'sudo nmap -sS -Pn -T4 -p 1-65535 --script=vuln 192.168.1.0/24',
+        html: '<span class="text-secondary">sudo</span> nmap <span class="text-primary-container">-sS -Pn</span> <span class="text-tertiary-fixed-dim">-T4 -p 1-65535</span> <span class="text-secondary-fixed">--script=vuln</span> <span class="text-outline">192.168.1.0/24</span>',
+        desc: 'فحص منافذ متقدم وخفي باستخدام تفادي جدار الحماية (Firewall Evasion)'
+      },
+      sqlmap: {
+        raw: 'sqlmap -u "https://api.internal/v1/auth" --data="user=admin&pass=1" --tamper=space2comment --risk=3 --level=5 --batch',
+        html: '<span class="text-secondary">sqlmap</span> -u <span class="text-primary-container">"https://api.internal/v1/auth"</span> <span class="text-tertiary-fixed-dim">--data="user=admin&amp;pass=1"</span> <span class="text-secondary-fixed">--tamper=space2comment</span> --risk=3 --level=5 --batch',
+        desc: 'حقن SQL متقدم مع تشويش WAF عبر نصوص Tamper وفحص دقيق للمعطيات'
+      },
+      volatility: {
+        raw: 'volatility3 -f memory.dump windows.malfind.Malfind --pid 4892',
+        html: '<span class="text-secondary">volatility3</span> -f memory.dump <span class="text-primary-container">windows.malfind.Malfind</span> <span class="text-tertiary-fixed-dim">--pid 4892</span>',
+        desc: 'تحليل الذاكرة العشوائية لاكتشاف عمليات الحقن الخفية والمخادعة في الـ Processes'
+      },
+      k8s: {
+        raw: 'kubectl auth can-i create pods --as=system:serviceaccount:default:dev-sa --all-namespaces',
+        html: '<span class="text-secondary">kubectl</span> auth can-i <span class="text-primary-container">create pods</span> <span class="text-tertiary-fixed-dim">--as=system:serviceaccount:default:dev-sa</span> <span class="text-secondary-fixed">--all-namespaces</span>',
+        desc: 'فحص وتدقيق الصلاحيات والامتيازات المفرطة في بيئة Kubernetes RBAC'
+      }
+    };
+
+    let activeRawCmd = commandPresets.nmap.raw;
+
+    function setCliPreset(key) {
+      const preset = commandPresets[key];
+      if (!preset) return;
+
+      activeRawCmd = preset.raw;
+      document.getElementById('active-cli-command').innerHTML = preset.html;
+      document.getElementById('cmd-description-ar').innerText = preset.desc;
+
+      document.querySelectorAll('.preset-btn').forEach(btn => {
+        btn.classList.remove('bg-surface-container-highest', 'text-primary-fixed');
+        btn.classList.add('bg-surface-container', 'text-on-surface-variant');
+      });
+
+      const activeBtn = document.getElementById('preset-' + key);
+      if (activeBtn) {
+        activeBtn.classList.remove('bg-surface-container', 'text-on-surface-variant');
+        activeBtn.classList.add('bg-surface-container-highest', 'text-primary-fixed');
+      }
+    }
+
+    function copyCurrentCommand() {
+      navigator.clipboard.writeText(activeRawCmd).then(() => {
+        const copyBtn = document.getElementById('copy-btn');
+        const copyText = document.getElementById('copy-text');
+        const copyIcon = document.getElementById('copy-icon');
+
+        copyText.innerText = 'تم النسخ بنجاح!';
+        copyIcon.innerText = 'check';
+        copyBtn.classList.add('text-secondary');
+
+        setTimeout(() => {
+          copyText.innerText = 'نسخ الأمر';
+          copyIcon.innerText = 'content_copy';
+          copyBtn.classList.remove('text-secondary');
+        }, 2000);
+      });
+    }
+
+    function scrollToTerminal() {
+      document.getElementById('terminal-section').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function openSqlPreview() {
+      const dbLink = document.querySelector('a[data-path="database-sql-architecture"]');
+      if (dbLink) {
+        dbLink.click();
+      } else {
+        alert('مستودع جداول الـ SQL متاح في شريط التنقل العلوي: هيكل قاعدة البيانات والـ SQL');
+      }
+    }
+  </script>
+</div></main><footer class="w-full bg-surface-container-lowest text-on-surface-variant"><div class="w-full px-gutter py-space-xl"><div class="grid grid-cols-1 md:grid-cols-4 gap-space-xl mb-space-lg"><div class="flex flex-col gap-space-sm"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-primary-container">security</span><span class="font-headline-sm text-headline-sm text-primary font-bold">CyberShield Hub</span></div><p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">بوابة الأمن السيبراني المتقدمة للمهندسين والمحللين الأمنيين في العالم العربي. تغطية شاملة للأدوات والتهديدات والهياكل الأمنية.</p></div><div class="flex flex-col gap-space-xs"><span class="font-label-status text-label-status text-on-surface uppercase mb-space-xs">المراجع والتوثيق الدولي</span><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="#">إطار عمل MITRE ATT&amp;CK</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="#">معايير أمان OWASP Top 10</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="#">قاعدة بيانات الثغرات CVE / NVD</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="#">منظومة NIST للتحكم الأمني</a></div><div class="flex flex-col gap-space-xs"><span class="font-label-status text-label-status text-on-surface uppercase mb-space-xs">المسارات الأكاديمية</span><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="#">شهادة CompTIA Security+</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="#">مسار محلل العمليات الأمنية SOC</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="#">هندسة استجابة الحوادث السيبرانية</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="#">دليل أوامر اختبار الاختراق الأحمر</a></div><div class="flex flex-col gap-space-xs"><span class="font-label-status text-label-status text-on-surface uppercase mb-space-xs">النواة التشغيلية والبروتوكول</span><div class="flex items-center gap-space-xs font-code-terminal text-code-terminal text-secondary"><span class="material-symbols-outlined text-sm">terminal</span><span>v1.0.0 CyberShield Engine</span></div><p class="font-body-sm text-body-sm text-outline">بيئة تشغيل محلية مشفرة مصممة وفق أحدث معايير المرونة التشغيلية السيبرانية.</p></div></div><div class="pt-space-md flex flex-col md:flex-row items-center justify-between gap-space-sm text-on-surface-variant font-body-sm text-body-sm"><div class="flex items-center gap-space-sm"><span class="w-2 h-2 rounded-full bg-secondary"></span><span>جميع الحقوق محفوظة لمنصة درع الأمن السيبراني العربي © 2025</span></div><div class="flex items-center gap-space-md font-code-snippet text-code-snippet"><span class="text-outline">ENCRYPTION: AES-256-GCM</span><span class="text-outline">STATUS: OPERATIONAL</span></div></div></div></footer><div id="cs-gate-nav" style="position:fixed;bottom:18px;left:18px;z-index:99999;display:flex;align-items:center;flex-wrap:wrap;gap:2px;max-width:calc(100vw - 36px);background:rgba(11,14,21,.92);border:1px solid #3a494a;border-radius:999px;padding:6px 8px;box-shadow:0 10px 30px rgba(0,0,0,.55);backdrop-filter:blur(10px);font-family:Segoe UI,Tahoma,sans-serif;direction:rtl"><a href="/" title="العودة إلى الصفحة الرئيسية" style="display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:999px;background:rgba(0,245,255,.12);color:#00f5ff;text-decoration:none;font-size:12px;font-weight:600;white-space:nowrap"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5.5 9.5V21h13V9.5"/></svg>العودة للرئيسية</a><a href="/home" style="padding:6px 10px;color:#b9caca;text-decoration:none;font-size:12px;white-space:nowrap">المجالات</a><a href="/cli" style="padding:6px 10px;color:#b9caca;text-decoration:none;font-size:12px;white-space:nowrap">الأدوات</a><a href="/sql" style="padding:6px 10px;color:#b9caca;text-decoration:none;font-size:12px;white-space:nowrap">قواعد البيانات</a><span aria-hidden="true" style="width:1px;height:16px;background:#3a494a;margin:0 5px"></span><span style="padding:6px 10px;color:#6b7a7c;font-size:11px;white-space:nowrap">تصميم وتطوير · <b style="color:#8b9a9c;font-weight:600">Eng. حاتم الصبان</b></span></div><script>(function(){document.addEventListener("click",function(e){var a=e.target&&e.target.closest?e.target.closest('a[href="#"]'):null;if(a){e.preventDefault();if(a.getAttribute("aria-disabled")==="true"){a.setAttribute("title","قسم الشهادات قيد الإنشاء");}}},true);})();</script></body></html>

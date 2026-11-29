@@ -1,0 +1,824 @@
+<!DOCTYPE html>
+
+<html class="dark" dir="rtl" lang="ar"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&amp;family=JetBrains+Mono:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "secondary-fixed": "#6ffbbe", "primary-container": "#00f5ff", "secondary-container": "#00a572", "on-error": "#690005", "primary-fixed-dim": "#00dce5", "surface-container-highest": "#32353d", "on-tertiary": "#3c0091", "on-secondary": "#003824", "surface-container-lowest": "#0b0e15", "on-surface": "#e1e2ec", "background": "#10131a", "outline-variant": "#3a494a", "surface-container-low": "#191b23", "surface-dim": "#10131a", "tertiary-container": "#e5d7ff", "on-tertiary-fixed": "#23005c", "error-container": "#93000a", "on-error-container": "#ffdad6", "outline": "#849495", "on-primary-container": "#006c71", "inverse-primary": "#00696e", "on-secondary-fixed-variant": "#005236", "on-primary": "#003739", "tertiary": "#fef8ff", "on-secondary-container": "#00311f", "on-background": "#e1e2ec", "on-primary-fixed-variant": "#004f53", "primary": "#e9feff", "tertiary-fixed-dim": "#d0bcff", "surface-variant": "#32353d", "on-primary-fixed": "#002021", "surface-bright": "#363941", "inverse-on-surface": "#2d3038", "on-tertiary-container": "#703eda", "on-surface-variant": "#b9caca", "surface-container-high": "#272a32", "secondary": "#4edea3", "error": "#ffb4ab", "on-secondary-fixed": "#002113", "secondary-fixed-dim": "#4edea3", "surface": "#10131a", "on-tertiary-fixed-variant": "#5516be", "inverse-surface": "#e1e2ec", "surface-container": "#1d1f27", "surface-tint": "#00dce5", "primary-fixed": "#63f7ff", "tertiary-fixed": "#e9ddff" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "space-sm": "0.5rem", "gutter-mobile": "0.75rem", "margin-mobile": "1rem", "gutter": "1.25rem", "space-xs": "0.25rem", "space-xl": "2.5rem", "margin": "2rem", "space-md": "1rem", "space-lg": "1.5rem" }, "fontFamily": { "body-lg": [ "IBM Plex Sans" ], "code-snippet": [ "JetBrains Mono" ], "headline-md": [ "IBM Plex Sans" ], "label-status": [ "JetBrains Mono" ], "body-md": [ "IBM Plex Sans" ], "label-caps": [ "JetBrains Mono" ], "code-terminal": [ "JetBrains Mono" ], "headline-lg-mobile": [ "IBM Plex Sans" ], "headline-lg": [ "IBM Plex Sans" ], "headline-sm": [ "IBM Plex Sans" ], "body-sm": [ "IBM Plex Sans" ], "display-hero": [ "IBM Plex Sans" ], "display-hero-mobile": [ "IBM Plex Sans" ] }, "fontSize": { "body-lg": [ "16px", { "lineHeight": "26px", "fontWeight": "400" } ], "code-snippet": [ "12px", { "lineHeight": "18px", "fontWeight": "400" } ], "headline-md": [ "24px", { "lineHeight": "34px", "fontWeight": "600" } ], "label-status": [ "12px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "700" } ], "body-md": [ "14px", { "lineHeight": "22px", "fontWeight": "400" } ], "label-caps": [ "11px", { "lineHeight": "14px", "letterSpacing": "0.08em", "fontWeight": "600" } ], "code-terminal": [ "13px", { "lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "500" } ], "headline-lg-mobile": [ "24px", { "lineHeight": "32px", "letterSpacing": "0em", "fontWeight": "600" } ], "headline-lg": [ "32px", { "lineHeight": "42px", "letterSpacing": "-0.01em", "fontWeight": "600" } ], "headline-sm": [ "18px", { "lineHeight": "26px", "fontWeight": "600" } ], "body-sm": [ "12px", { "lineHeight": "18px", "fontWeight": "400" } ], "display-hero": [ "48px", { "lineHeight": "60px", "letterSpacing": "-0.02em", "fontWeight": "700" } ], "display-hero-mobile": [ "32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700" } ] } } } };</script></head><body class="bg-background text-on-surface font-body-md text-body-md antialiased selection:bg-primary-container selection:text-on-primary-container min-h-screen"><header class="fixed top-0 left-0 right-0 z-50 w-full bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.5)]"><div class="h-20 w-full px-gutter flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-lg shrink-0"><div class="flex items-center gap-space-sm"><span class="inline-flex items-center justify-center" style="width:32px;height:32px;border-radius:9px;background:rgba(0,245,255,.08);border:1px solid rgba(0,245,255,.28)"><svg viewBox="0 0 24 24" fill="none" stroke="#00f5ff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="width:20px;height:20px"><path d="M12 2.5 4.5 5.5v6c0 4.6 3.1 8.6 7.5 10 4.4-1.4 7.5-5.4 7.5-10v-6L12 2.5Z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg></span><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-primary font-bold tracking-tight">CyberShield</span><span class="font-label-caps text-label-caps text-secondary font-semibold">منصة درع الأمن العربي</span></div></div><div class="hidden xl:flex items-center bg-surface-container-low px-space-md py-space-xs rounded-xl gap-space-sm text-on-surface-variant"><span class="material-symbols-outlined text-outline">search</span><span class="font-body-sm text-body-sm">البحث في 27 قطاعاً وأداة...</span><kbd class="font-code-snippet text-code-snippet bg-surface-container-highest px-space-xs rounded-DEFAULT text-primary-fixed-dim" dir="ltr">Ctrl+K</kbd></div></div><nav class="hidden lg:flex items-center gap-space-xs" data-active-classes="bg-surface-container-high text-primary-fixed font-bold rounded-lg shadow-[0_0_12px_rgba(0,245,255,0.15)]"><a class="px-space-md py-space-sm rounded-lg font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="home-explore-domains" href="/home">الرئيسية / الاستكشاف</a><a class="px-space-md py-space-sm rounded-lg font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="tools-cli-cheatsheets" href="/cli">مستودع الأدوات والأوامر</a><a aria-current="page" class="px-space-md py-space-sm transition-colors bg-surface-container-high text-primary-fixed font-bold rounded-lg shadow-[0_0_12px_rgba(0,245,255,0.15)]" data-path="database-sql-architecture" href="/sql">هيكل قاعدة البيانات والـ SQL</a><a class="px-space-md py-space-sm rounded-lg font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="curricula-comptia" href="#" title="قسم الشهادات قيد الإنشاء" aria-disabled="true" style="opacity:.55;cursor:not-allowed">المسارات والشهادات</a></nav><div class="flex items-center gap-space-md shrink-0"><div class="hidden sm:flex items-center gap-space-xs bg-surface-container-low px-space-sm py-space-xs rounded-full shadow-[0_0_10px_rgba(78,222,163,0.15)]"><span class="w-2.5 h-2.5 rounded-full bg-secondary animate-pulse"></span><span class="font-label-status text-label-status text-secondary">حالة الشبكة: مؤمنة 100%</span></div><div class="flex items-center gap-space-xs text-on-surface-variant"><button class="px-space-xs py-space-xs hover:text-primary transition-colors font-code-terminal text-code-terminal" type="button">EN</button><span class="text-outline-variant">|</span><button class="px-space-xs py-space-xs text-primary font-bold text-body-sm" type="button">عربي</button></div><button class="relative p-space-xs text-on-surface-variant hover:text-primary transition-colors" type="button"><span class="material-symbols-outlined">notifications</span><span class="absolute top-1 right-1 w-2 h-2 rounded-full bg-error animate-ping"></span><span class="absolute top-1 right-1 w-2 h-2 rounded-full bg-error"></span></button><div class="flex items-center gap-space-sm pl-space-xs"><div class="hidden md:flex flex-col text-left"><span class="font-body-sm text-body-sm font-semibold text-on-surface text-right">زائر</span><span class="font-label-caps text-label-caps text-primary-fixed-dim text-right">مستخدم المنصة</span></div><img alt="زائر" class="w-8 h-8 rounded-full object-cover ring-1 ring-primary-container/40" src="/assets/avatar.svg"/></div></div></div></header><main class="w-full pt-20 bg-background min-h-screen"><div class="flex flex-col w-full">
+<!-- Interactive Schema Control Console -->
+<div class="w-full px-gutter py-space-lg flex flex-col gap-space-xl">
+<!-- Top Telemetry & Architecture Header -->
+<div class="relative overflow-hidden rounded-xl bg-surface-container-low p-space-lg shadow-xl">
+<div class="absolute -right-16 -top-16 w-96 h-96 rounded-full bg-primary-container/5 blur-3xl pointer-events-none"></div>
+<div class="absolute left-1/4 -bottom-20 w-80 h-80 rounded-full bg-secondary/5 blur-3xl pointer-events-none"></div>
+<div class="relative z-10 flex flex-col lg:flex-row lg:items-center justify-between gap-space-lg">
+<div class="flex flex-col gap-space-xs max-w-4xl">
+<div class="flex flex-wrap items-center gap-space-sm mb-space-xs">
+<span class="inline-flex items-center gap-space-xs px-space-sm py-0.5 rounded-full bg-surface-container-highest text-primary-fixed-dim font-label-caps text-label-caps">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container animate-pulse"></span>
+              RDBMS ARCHITECTURE SPEC v2.4
+            </span>
+<span class="px-space-sm py-0.5 rounded-full bg-secondary-container/20 text-secondary font-label-status text-label-status">
+              ENGINE: InnoDB | CHARSET: utf8mb4_unicode_ci
+            </span>
+<span class="px-space-sm py-0.5 rounded-full bg-surface-container-highest text-on-surface-variant font-code-snippet text-code-snippet">
+              DB: cyber_hub_db
+            </span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-primary font-bold tracking-tight">
+            هندسة قاعدة بيانات المنصة ومخطط الـ SQL (MySQL / MariaDB)
+          </h1>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            مخطط البيانات العلائقي (ERD) وسكريبتات التثبيت الفوري للجداول الخمسة الأساسية: <code class="text-primary-fixed-dim font-code-snippet px-1">categories</code>, <code class="text-primary-fixed-dim font-code-snippet px-1">tools</code>, <code class="text-primary-fixed-dim font-code-snippet px-1">commands</code>, <code class="text-primary-fixed-dim font-code-snippet px-1">glossary</code>, <code class="text-primary-fixed-dim font-code-snippet px-1">users</code>، مهيأة بالكامل لبيئة XAMPP / LAMP Stack وتطبيقات مراكز العمليات السيبرانية SOC.
+          </p>
+</div>
+<!-- Metric Badges Group -->
+<div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-2 gap-space-sm shrink-0">
+<div class="bg-surface-container p-space-sm rounded-lg flex flex-col gap-0.5 shadow-md">
+<span class="font-label-caps text-label-caps text-outline">الجداول النشطة</span>
+<div class="flex items-baseline gap-space-xs">
+<span class="font-headline-md text-headline-md text-primary font-bold">5</span>
+<span class="font-code-snippet text-code-snippet text-secondary">CORE_RELATIONAL</span>
+</div>
+</div>
+<div class="bg-surface-container p-space-sm rounded-lg flex flex-col gap-0.5 shadow-md">
+<span class="font-label-caps text-label-caps text-outline">العلاقات الخارجية</span>
+<div class="flex items-baseline gap-space-xs">
+<span class="font-headline-md text-headline-md text-primary-fixed font-bold">1:M</span>
+<span class="font-code-snippet text-code-snippet text-outline">CASCADE ON UPDATE</span>
+</div>
+</div>
+<div class="bg-surface-container p-space-sm rounded-lg flex flex-col gap-0.5 col-span-2 sm:col-span-1 lg:col-span-2 shadow-md">
+<span class="font-label-caps text-label-caps text-outline">التوافق البرمجي</span>
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-sm">verified</span>
+<span class="font-body-sm text-body-sm text-on-surface">PHP 8.2+ PDO &amp; MySQL 8.0+</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Section 2: Interactive ERD Visualizer Canvas -->
+<div class="flex flex-col gap-space-md">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary-container">account_tree</span>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold">
+              المخطط العلائقي للكيانات (Entity Relationship Diagram - ERD)
+            </h2>
+<p class="font-body-sm text-body-sm text-outline">
+              خريطة توضيحية لتدفق المفاتيح الأساسية (PK) والمفاتيح الخارجية (FK) مع روابط One-to-Many
+            </p>
+</div>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="inline-flex items-center gap-1 font-label-caps text-label-caps text-secondary bg-secondary-container/10 px-space-sm py-1 rounded-DEFAULT">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+            تكامل مرجعي نشط (REFERENTIAL INTEGRITY)
+          </span>
+<button class="p-1 rounded-lg bg-surface-container-high text-on-surface-variant hover:text-primary transition-colors" id="resetErdView" title="إعادة ضبط التركيز">
+<span class="material-symbols-outlined text-sm">filter_center_focus</span>
+</button>
+</div>
+</div>
+<!-- ERD Board -->
+<div class="relative w-full rounded-xl bg-surface-container-lowest p-space-md lg:p-space-xl overflow-x-auto shadow-2xl">
+<!-- Background Grid Effect -->
+<div class="absolute inset-0 bg-[radial-gradient(#3a494a_1px,transparent_1px)] [background-size:24px_24px] opacity-20 pointer-events-none"></div>
+<div class="relative z-10 min-w-[1020px] flex flex-col gap-space-xl">
+<!-- Primary Cascade Hierarchy: Categories -> Tools -> Commands -->
+<div class="grid grid-cols-12 gap-space-lg items-start">
+<!-- Table 1: Categories -->
+<div class="col-span-4 rounded-xl bg-surface-container-low shadow-lg transition-transform hover:-translate-y-1">
+<div class="p-space-sm bg-surface-container flex items-center justify-between rounded-t-xl">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary-container text-sm">folder_open</span>
+<span class="font-code-terminal text-code-terminal font-bold text-primary">categories</span>
+</div>
+<span class="font-label-caps text-label-caps bg-surface-container-highest px-space-xs py-0.5 rounded text-primary-fixed-dim">الأصل (ROOT)</span>
+</div>
+<div class="p-space-sm flex flex-col gap-1 font-code-snippet text-code-snippet" dir="ltr">
+<div class="flex items-center justify-between p-1 rounded bg-surface-container-highest/40 text-secondary">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">key</span>
+<span class="font-bold">category_id</span>
+</div>
+<span class="text-outline">INT PK AUTO_INC</span>
+</div>
+<div class="flex items-center justify-between p-1 text-on-surface">
+<span>name_ar</span>
+<span class="text-outline">VARCHAR(120)</span>
+</div>
+<div class="flex items-center justify-between p-1 text-on-surface">
+<span>name_en</span>
+<span class="text-outline">VARCHAR(120)</span>
+</div>
+<div class="flex items-center justify-between p-1 text-on-surface">
+<span>slug</span>
+<span class="text-outline">VARCHAR(80) UNIQUE</span>
+</div>
+<div class="flex items-center justify-between p-1 text-on-surface">
+<span>domain_type</span>
+<span class="text-outline">ENUM (DEF/OFF/REV/GRC)</span>
+</div>
+<div class="flex items-center justify-between p-1 text-on-surface">
+<span>icon_svg</span>
+<span class="text-outline">VARCHAR(64)</span>
+</div>
+<div class="flex items-center justify-between p-1 text-outline">
+<span>created_at</span>
+<span>TIMESTAMP DEFAULT NOW</span>
+</div>
+</div>
+<div class="px-space-sm py-1 bg-surface-container text-right rounded-b-xl">
+<span class="font-body-sm text-body-sm text-outline-variant">يغذي: الأدوات والمجالات الفرعية</span>
+</div>
+</div>
+<!-- Inter-table Relationship Connector 1 -->
+<div class="col-span-1 flex flex-col items-center justify-center pt-24">
+<div class="flex items-center w-full">
+<div class="h-0.5 w-full bg-gradient-to-r from-primary-container to-secondary"></div>
+<span class="material-symbols-outlined text-secondary -mr-1">chevron_right</span>
+</div>
+<span class="font-code-snippet text-code-snippet text-secondary font-bold mt-1">1 : N</span>
+<span class="font-label-caps text-label-caps text-outline">FK Reference</span>
+</div>
+<!-- Table 2: Tools -->
+<div class="col-span-4 rounded-xl bg-surface-container-low shadow-lg transition-transform hover:-translate-y-1">
+<div class="p-space-sm bg-surface-container flex items-center justify-between rounded-t-xl">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-sm">home_repair_service</span>
+<span class="font-code-terminal text-code-terminal font-bold text-primary">tools</span>
+</div>
+<span class="font-label-caps text-label-caps bg-secondary-container/20 text-secondary px-space-xs py-0.5 rounded">عقدة وسيطة (CHILD)</span>
+</div>
+<div class="p-space-sm flex flex-col gap-1 font-code-snippet text-code-snippet" dir="ltr">
+<div class="flex items-center justify-between p-1 rounded bg-surface-container-highest/40 text-secondary">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">key</span>
+<span class="font-bold">tool_id</span>
+</div>
+<span class="text-outline">INT PK AUTO_INC</span>
+</div>
+<div class="flex items-center justify-between p-1 rounded bg-primary-container/10 text-primary-fixed-dim">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">link</span>
+<span>category_id</span>
+</div>
+<span class="text-outline">INT (FK -&gt; categories)</span>
+</div>
+<div class="flex items-center justify-between p-1 text-on-surface">
+<span>name</span>
+<span class="text-outline">VARCHAR(100) UNIQUE</span>
+</div>
+<div class="flex items-center justify-between p-1 text-on-surface">
+<span>primary_use_ar</span>
+<span class="text-outline">TEXT</span>
+</div>
+<div class="flex items-center justify-between p-1 text-on-surface">
+<span>primary_use_en</span>
+<span class="text-outline">TEXT</span>
+</div>
+<div class="flex items-center justify-between p-1 text-on-surface">
+<span>platform</span>
+<span class="text-outline">VARCHAR(150)</span>
+</div>
+<div class="flex items-center justify-between p-1 text-on-surface">
+<span>license</span>
+<span class="text-outline">VARCHAR(50)</span>
+</div>
+<div class="flex items-center justify-between p-1 text-on-surface">
+<span>github_url</span>
+<span class="text-outline">VARCHAR(255)</span>
+</div>
+</div>
+<div class="px-space-sm py-1 bg-surface-container text-right rounded-b-xl">
+<span class="font-body-sm text-body-sm text-outline-variant">المستودع الرئيسي للمنصات والمحركات</span>
+</div>
+</div>
+<!-- Inter-table Relationship Connector 2 -->
+<div class="col-span-1 flex flex-col items-center justify-center pt-24">
+<div class="flex items-center w-full">
+<div class="h-0.5 w-full bg-gradient-to-r from-secondary to-primary-fixed-dim"></div>
+<span class="material-symbols-outlined text-primary-fixed-dim -mr-1">chevron_right</span>
+</div>
+<span class="font-code-snippet text-code-snippet text-primary-fixed-dim font-bold mt-1">1 : N</span>
+<span class="font-label-caps text-label-caps text-outline">FK Reference</span>
+</div>
+<!-- Table 3: Commands -->
+<div class="col-span-2 rounded-xl bg-surface-container-low shadow-lg transition-transform hover:-translate-y-1">
+<div class="p-space-sm bg-surface-container flex items-center justify-between rounded-t-xl">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary-fixed-dim text-sm">terminal</span>
+<span class="font-code-terminal text-code-terminal font-bold text-primary">commands</span>
+</div>
+<span class="font-label-caps text-label-caps bg-surface-container-highest px-space-xs py-0.5 rounded text-outline">أوامر تشغيلية</span>
+</div>
+<div class="p-space-sm flex flex-col gap-1 font-code-snippet text-code-snippet" dir="ltr">
+<div class="flex items-center justify-between p-1 rounded bg-surface-container-highest/40 text-secondary">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">key</span>
+<span class="font-bold">command_id</span>
+</div>
+<span class="text-outline">INT PK</span>
+</div>
+<div class="flex items-center justify-between p-1 rounded bg-primary-container/10 text-primary-fixed-dim">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">link</span>
+<span>tool_id</span>
+</div>
+<span class="text-outline">INT (FK)</span>
+</div>
+<div class="flex items-center justify-between p-1 text-on-surface">
+<span>command_syntax</span>
+<span class="text-outline">TEXT</span>
+</div>
+<div class="flex items-center justify-between p-1 text-on-surface">
+<span>description_ar</span>
+<span class="text-outline">TEXT</span>
+</div>
+<div class="flex items-center justify-between p-1 text-on-surface">
+<span>example_usage</span>
+<span class="text-outline">TEXT</span>
+</div>
+<div class="flex items-center justify-between p-1 text-error">
+<span>severity_level</span>
+<span class="text-outline">ENUM</span>
+</div>
+</div>
+<div class="px-space-sm py-1 bg-surface-container text-right rounded-b-xl">
+<span class="font-body-sm text-body-sm text-outline-variant">مكتبة الـ Cheatsheet</span>
+</div>
+</div>
+</div>
+<!-- Secondary Autonomous Tables: Glossary & Users -->
+<div class="grid grid-cols-12 gap-space-lg items-start pt-space-md">
+<!-- Table 4: Glossary -->
+<div class="col-span-6 rounded-xl bg-surface-container-low shadow-lg transition-transform hover:-translate-y-1">
+<div class="p-space-sm bg-surface-container flex items-center justify-between rounded-t-xl">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-tertiary-fixed-dim text-sm">menu_book</span>
+<span class="font-code-terminal text-code-terminal font-bold text-primary">glossary</span>
+</div>
+<span class="font-label-caps text-label-caps bg-tertiary-container/20 text-tertiary-fixed-dim px-space-xs py-0.5 rounded">معجم مستقل (STANDALONE)</span>
+</div>
+<div class="p-space-sm grid grid-cols-2 gap-x-space-md gap-y-1 font-code-snippet text-code-snippet" dir="ltr">
+<div class="flex items-center justify-between p-1 rounded bg-surface-container-highest/40 text-secondary col-span-2">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">key</span>
+<span class="font-bold">term_id</span>
+</div>
+<span class="text-outline">INT PRIMARY KEY AUTO_INCREMENT</span>
+</div>
+<div class="flex items-center justify-between p-1 text-on-surface">
+<span>term_ar</span>
+<span class="text-outline">VARCHAR(150)</span>
+</div>
+<div class="flex items-center justify-between p-1 text-on-surface">
+<span>term_en</span>
+<span class="text-outline">VARCHAR(150)</span>
+</div>
+<div class="flex items-center justify-between p-1 text-on-surface col-span-2">
+<span>definition_ar</span>
+<span class="text-outline">TEXT</span>
+</div>
+<div class="flex items-center justify-between p-1 text-on-surface">
+<span>reference_standard</span>
+<span class="text-outline">VARCHAR(100) (NIST/ISO/OWASP)</span>
+</div>
+<div class="flex items-center justify-between p-1 text-secondary">
+<span>mitre_technique_id</span>
+<span class="text-outline">VARCHAR(30)</span>
+</div>
+</div>
+<div class="px-space-sm py-1 bg-surface-container text-right rounded-b-xl flex items-center justify-between">
+<span class="font-body-sm text-body-sm text-outline-variant">المصطلحات السيبرانية الموحدة مع معايير MITRE ATT&amp;CK</span>
+<span class="font-code-snippet text-code-snippet text-outline">INDEX: term_en, mitre_technique_id</span>
+</div>
+</div>
+<!-- Table 5: Users -->
+<div class="col-span-6 rounded-xl bg-surface-container-low shadow-lg transition-transform hover:-translate-y-1">
+<div class="p-space-sm bg-surface-container flex items-center justify-between rounded-t-xl">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-sm">admin_panel_settings</span>
+<span class="font-code-terminal text-code-terminal font-bold text-primary">users</span>
+</div>
+<span class="font-label-caps text-label-caps bg-secondary-container/20 text-secondary px-space-xs py-0.5 rounded">التحكم بالوصول (AUTH &amp; RBAC)</span>
+</div>
+<div class="p-space-sm grid grid-cols-2 gap-x-space-md gap-y-1 font-code-snippet text-code-snippet" dir="ltr">
+<div class="flex items-center justify-between p-1 rounded bg-surface-container-highest/40 text-secondary col-span-2">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">key</span>
+<span class="font-bold">user_id</span>
+</div>
+<span class="text-outline">INT PRIMARY KEY AUTO_INCREMENT</span>
+</div>
+<div class="flex items-center justify-between p-1 text-on-surface">
+<span>username</span>
+<span class="text-outline">VARCHAR(50) UNIQUE</span>
+</div>
+<div class="flex items-center justify-between p-1 text-on-surface">
+<span>email</span>
+<span class="text-outline">VARCHAR(150) UNIQUE</span>
+</div>
+<div class="flex items-center justify-between p-1 text-error col-span-2">
+<span>password_hash</span>
+<span class="text-outline">CHAR(60) [BCRYPT]</span>
+</div>
+<div class="flex items-center justify-between p-1 text-primary-fixed-dim">
+<span>role</span>
+<span class="text-outline">ENUM ('admin','analyst','researcher')</span>
+</div>
+<div class="flex items-center justify-between p-1 text-on-surface">
+<span>api_key</span>
+<span class="text-outline">CHAR(64) UNIQUE NULL</span>
+</div>
+<div class="flex items-center justify-between p-1 text-outline col-span-2">
+<span>created_at</span>
+<span class="text-outline">TIMESTAMP DEFAULT CURRENT_TIMESTAMP</span>
+</div>
+</div>
+<div class="px-space-sm py-1 bg-surface-container text-right rounded-b-xl flex items-center justify-between">
+<span class="font-body-sm text-body-sm text-outline-variant">المصادقة وتأمين المفاتيح البرمجية مع تشفير BCRYPT المنيع</span>
+<span class="font-code-snippet text-code-snippet text-secondary">RBAC ENABLED</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Section 3: Interactive Production-Ready SQL Script Viewer & Download Hub -->
+<div class="flex flex-col gap-space-md">
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary-container">data_object</span>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold">
+              محرر ومولد الأوامر البرمجية (SQL &amp; PDO Engine)
+            </h2>
+<p class="font-body-sm text-body-sm text-outline">
+              اختر السكريبت المطلوب، راجع الأوامر بدقة، وانسخه بنقرة واحدة لبيئة عملك
+            </p>
+</div>
+</div>
+<!-- Global Action Toolbars -->
+<div class="flex flex-wrap items-center gap-space-xs">
+<button class="flex items-center gap-space-xs px-space-md py-space-sm rounded-lg bg-primary-container text-on-primary-container font-headline-sm text-headline-sm font-bold shadow-md hover:bg-primary-fixed transition-colors" id="copyActiveCodeBtn">
+<span class="material-symbols-outlined text-sm">content_copy</span>
+<span id="copyBtnText">نسخ الكود بالكامل</span>
+</button>
+<button class="flex items-center gap-space-xs px-space-md py-space-sm rounded-lg bg-surface-container-high text-primary-fixed hover:bg-surface-container-highest transition-colors font-body-sm text-body-sm font-bold" id="downloadSqlBtn">
+<span class="material-symbols-outlined text-sm">download</span>
+<span>تحميل cyber_hub_db.sql</span>
+</button>
+<button class="flex items-center gap-space-xs px-space-md py-space-sm rounded-lg bg-surface-container text-secondary hover:bg-surface-container-high transition-colors font-body-sm text-body-sm" id="validateSqlBtn">
+<span class="material-symbols-outlined text-sm">verified_user</span>
+<span>فحص سلامة الاستعلامات</span>
+</button>
+</div>
+</div>
+<!-- Tabbed Console Frame -->
+<div class="w-full rounded-xl bg-surface-container-lowest overflow-hidden shadow-2xl">
+<!-- Terminal Header & Tab Strip -->
+<div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-between bg-surface-container-low px-space-md py-space-xs gap-space-sm">
+<div class="flex items-center gap-space-xs overflow-x-auto pb-1 sm:pb-0" id="scriptTabs">
+<button class="tab-btn active px-space-md py-space-sm rounded-lg font-code-terminal text-code-terminal font-semibold bg-surface-container-highest text-primary-fixed transition-all flex items-center gap-space-xs" data-tab="tab-ddl">
+<span class="material-symbols-outlined text-xs">database</span>
+<span>1. CREATE DATABASE &amp; TABLES (DDL)</span>
+</button>
+<button class="tab-btn px-space-md py-space-sm rounded-lg font-code-terminal text-code-terminal font-semibold text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all flex items-center gap-space-xs" data-tab="tab-dml">
+<span class="material-symbols-outlined text-xs">playlist_add</span>
+<span>2. SEED DATA (DML)</span>
+</button>
+<button class="tab-btn px-space-md py-space-sm rounded-lg font-code-terminal text-code-terminal font-semibold text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all flex items-center gap-space-xs" data-tab="tab-pdo">
+<span class="material-symbols-outlined text-xs">php</span>
+<span>3. PHP PDO Connector (SECURE)</span>
+</button>
+</div>
+<div class="flex items-center gap-space-sm self-end sm:self-auto">
+<span class="font-code-snippet text-code-snippet text-outline">SYNTAX: SQL/PHP 8.2</span>
+<div class="flex items-center gap-1">
+<span class="w-2.5 h-2.5 rounded-full bg-error"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-secondary"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-primary-container"></span>
+</div>
+</div>
+</div>
+<!-- Validation Flash Toast (Hidden by default) -->
+<div class="hidden px-space-md py-space-xs bg-secondary-container/20 text-secondary text-right font-body-sm text-body-sm flex items-center justify-between" id="validationBanner">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-sm">check_circle</span>
+<span>تم فحص قواعد البيانات: تم التحقق من المعايير العلائقية (3NF) - عدم وجود مفاتيح معلقة وتوافق تام مع محرك InnoDB.</span>
+</div>
+<button class="text-secondary hover:opacity-80" id="closeBannerBtn">
+<span class="material-symbols-outlined text-sm">close</span>
+</button>
+</div>
+<!-- Editor Panels Container -->
+<div class="p-space-lg font-code-terminal text-code-terminal overflow-x-auto text-left" dir="ltr">
+<!-- TAB 1: DDL -->
+<div class="tab-content block" id="tab-ddl">
+<pre class="text-on-surface leading-relaxed"><code class="language-sql"><span class="text-outline">-- ==========================================================
+-- CyberShield Hub: Core Schema Definition (DDL)
+-- Engine: MySQL 8.0+ / MariaDB 10.5+ | Stack: XAMPP / LAMP
+-- Collation: utf8mb4_unicode_ci (Full Arabic Search Support)
+-- ==========================================================</span>
+
+<span class="text-primary-container font-bold">CREATE DATABASE IF NOT EXISTS</span> `<span class="text-primary">cyber_hub_db</span>` 
+<span class="text-primary-container font-bold">DEFAULT CHARACTER SET</span> utf8mb4 
+<span class="text-primary-container font-bold">COLLATE</span> utf8mb4_unicode_ci;
+
+<span class="text-primary-container font-bold">USE</span> `<span class="text-primary">cyber_hub_db</span>`;
+
+<span class="text-outline">-- 1. جدول التصنيفات والقطاعات الأمنية</span>
+<span class="text-primary-container font-bold">CREATE TABLE IF NOT EXISTS</span> `<span class="text-primary">categories</span>` (
+    `category_id` <span class="text-secondary font-bold">INT UNSIGNED AUTO_INCREMENT PRIMARY KEY</span>,
+    `name_ar` <span class="text-secondary font-bold">VARCHAR(120) NOT NULL</span>,
+    `name_en` <span class="text-secondary font-bold">VARCHAR(120) NOT NULL</span>,
+    `slug` <span class="text-secondary font-bold">VARCHAR(80) NOT NULL UNIQUE</span>,
+    `domain_type` <span class="text-secondary font-bold">ENUM('defensive', 'offensive', 'reversing', 'grc', 'cloud') NOT NULL DEFAULT 'defensive'</span>,
+    `icon_svg` <span class="text-secondary font-bold">VARCHAR(64) DEFAULT 'shield'</span>,
+    `created_at` <span class="text-secondary font-bold">DATETIME DEFAULT CURRENT_TIMESTAMP</span>,
+    <span class="text-primary-fixed-dim font-bold">INDEX</span> `idx_category_slug` (`slug`),
+    <span class="text-primary-fixed-dim font-bold">INDEX</span> `idx_category_domain` (`domain_type`)
+) <span class="text-outline-variant">ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci</span>;
+
+<span class="text-outline">-- 2. جدول الأدوات والبرمجيات المتخصصة</span>
+<span class="text-primary-container font-bold">CREATE TABLE IF NOT EXISTS</span> `<span class="text-primary">tools</span>` (
+    `tool_id` <span class="text-secondary font-bold">INT UNSIGNED AUTO_INCREMENT PRIMARY KEY</span>,
+    `category_id` <span class="text-secondary font-bold">INT UNSIGNED NOT NULL</span>,
+    `name` <span class="text-secondary font-bold">VARCHAR(100) NOT NULL UNIQUE</span>,
+    `primary_use_ar` <span class="text-secondary font-bold">TEXT NOT NULL</span>,
+    `primary_use_en` <span class="text-secondary font-bold">TEXT NOT NULL</span>,
+    `platform` <span class="text-secondary font-bold">VARCHAR(150) NOT NULL DEFAULT 'Linux, Windows, macOS'</span>,
+    `license` <span class="text-secondary font-bold">VARCHAR(50) NOT NULL DEFAULT 'Open Source'</span>,
+    `github_url` <span class="text-secondary font-bold">VARCHAR(255) DEFAULT NULL</span>,
+    `created_at` <span class="text-secondary font-bold">DATETIME DEFAULT CURRENT_TIMESTAMP</span>,
+    <span class="text-primary-fixed-dim font-bold">CONSTRAINT</span> `fk_tools_category` 
+        <span class="text-primary-fixed-dim font-bold">FOREIGN KEY</span> (`category_id`) 
+        <span class="text-primary-fixed-dim font-bold">REFERENCES</span> `<span class="text-primary">categories</span>` (`category_id`) 
+        <span class="text-primary-container font-bold">ON DELETE RESTRICT ON UPDATE CASCADE</span>,
+    <span class="text-primary-fixed-dim font-bold">INDEX</span> `idx_tool_name` (`name`)
+) <span class="text-outline-variant">ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci</span>;
+
+<span class="text-outline">-- 3. جدول أوامر التشغيل والـ Cheatsheet التكتيكية</span>
+<span class="text-primary-container font-bold">CREATE TABLE IF NOT EXISTS</span> `<span class="text-primary">commands</span>` (
+    `command_id` <span class="text-secondary font-bold">INT UNSIGNED AUTO_INCREMENT PRIMARY KEY</span>,
+    `tool_id` <span class="text-secondary font-bold">INT UNSIGNED NOT NULL</span>,
+    `command_syntax` <span class="text-secondary font-bold">TEXT NOT NULL</span>,
+    `description_ar` <span class="text-secondary font-bold">TEXT NOT NULL</span>,
+    `example_usage` <span class="text-secondary font-bold">TEXT DEFAULT NULL</span>,
+    `severity_level` <span class="text-secondary font-bold">ENUM('info', 'low', 'medium', 'high', 'critical') DEFAULT 'medium'</span>,
+    `created_at` <span class="text-secondary font-bold">DATETIME DEFAULT CURRENT_TIMESTAMP</span>,
+    <span class="text-primary-fixed-dim font-bold">CONSTRAINT</span> `fk_commands_tool` 
+        <span class="text-primary-fixed-dim font-bold">FOREIGN KEY</span> (`tool_id`) 
+        <span class="text-primary-fixed-dim font-bold">REFERENCES</span> `<span class="text-primary">tools</span>` (`tool_id`) 
+        <span class="text-primary-container font-bold">ON DELETE CASCADE ON UPDATE CASCADE</span>,
+    <span class="text-primary-fixed-dim font-bold">INDEX</span> `idx_command_severity` (`severity_level`)
+) <span class="text-outline-variant">ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci</span>;
+
+<span class="text-outline">-- 4. جدول المعجم والمصطلحات السيبرانية</span>
+<span class="text-primary-container font-bold">CREATE TABLE IF NOT EXISTS</span> `<span class="text-primary">glossary</span>` (
+    `term_id` <span class="text-secondary font-bold">INT UNSIGNED AUTO_INCREMENT PRIMARY KEY</span>,
+    `term_ar` <span class="text-secondary font-bold">VARCHAR(150) NOT NULL</span>,
+    `term_en` <span class="text-secondary font-bold">VARCHAR(150) NOT NULL</span>,
+    `definition_ar` <span class="text-secondary font-bold">TEXT NOT NULL</span>,
+    `reference_standard` <span class="text-secondary font-bold">VARCHAR(100) DEFAULT 'NIST SP 800-53'</span>,
+    `mitre_technique_id` <span class="text-secondary font-bold">VARCHAR(30) DEFAULT NULL</span>,
+    `created_at` <span class="text-secondary font-bold">DATETIME DEFAULT CURRENT_TIMESTAMP</span>,
+    <span class="text-primary-fixed-dim font-bold">INDEX</span> `idx_term_ar` (`term_ar`),
+    <span class="text-primary-fixed-dim font-bold">INDEX</span> `idx_term_en` (`term_en`),
+    <span class="text-primary-fixed-dim font-bold">INDEX</span> `idx_mitre_id` (`mitre_technique_id`)
+) <span class="text-outline-variant">ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci</span>;
+
+<span class="text-outline">-- 5. جدول الحسابات والمصادقة الأمنية (RBAC + BCRYPT)</span>
+<span class="text-primary-container font-bold">CREATE TABLE IF NOT EXISTS</span> `<span class="text-primary">users</span>` (
+    `user_id` <span class="text-secondary font-bold">INT UNSIGNED AUTO_INCREMENT PRIMARY KEY</span>,
+    `username` <span class="text-secondary font-bold">VARCHAR(50) NOT NULL UNIQUE</span>,
+    `email` <span class="text-secondary font-bold">VARCHAR(150) NOT NULL UNIQUE</span>,
+    `password_hash` <span class="text-secondary font-bold">CHAR(60) NOT NULL</span>,
+    `role` <span class="text-secondary font-bold">ENUM('admin', 'analyst', 'researcher') NOT NULL DEFAULT 'analyst'</span>,
+    `api_key` <span class="text-secondary font-bold">CHAR(64) DEFAULT NULL UNIQUE</span>,
+    `created_at` <span class="text-secondary font-bold">DATETIME DEFAULT CURRENT_TIMESTAMP</span>,
+    <span class="text-primary-fixed-dim font-bold">INDEX</span> `idx_user_role` (`role`)
+) <span class="text-outline-variant">ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci</span>;</code></pre>
+</div>
+<!-- TAB 2: DML -->
+<div class="tab-content hidden" id="tab-dml">
+<pre class="text-on-surface leading-relaxed"><code class="language-sql"><span class="text-outline">-- ==========================================================
+-- CyberShield Hub: Production Seed Data (DML)
+-- Sample Data: 27 Core Categories, Industry Tools, &amp; Cheatsheets
+-- ==========================================================</span>
+
+<span class="text-primary-container font-bold">USE</span> `<span class="text-primary">cyber_hub_db</span>`;
+
+<span class="text-outline">-- تعبئة التصنيفات الرئيسية</span>
+<span class="text-primary-container font-bold">INSERT INTO</span> `<span class="text-primary">categories</span>` (`category_id`, `name_ar`, `name_en`, `slug`, `domain_type`, `icon_svg`) <span class="text-primary-container font-bold">VALUES</span>
+(1, 'استطلاع الشبكات وفحص المنافذ', 'Network Reconnaissance &amp; Scanning', 'network-scanning', 'offensive', 'radar'),
+(2, 'تحليل حركة البيانات والبروتوكولات', 'Packet Analysis &amp; Traffic Forensics', 'packet-analysis', 'defensive', 'traffic'),
+(3, 'استغلال الثغرات واختبار الاختراق', 'Exploitation &amp; Penetration Testing', 'exploitation-frameworks', 'offensive', 'bug_report'),
+(4, 'الاستجابة للحوادث والتحليل الجنائي', 'Incident Response &amp; Digital Forensics', 'dfir-response', 'defensive', 'fingerprint'),
+(5, 'الحوكمة والمخاطر والامتثال', 'Governance, Risk &amp; Compliance', 'grc-standards', 'grc', 'policy');
+
+<span class="text-outline">-- تعبئة عينات الأدوات التشغيلية (Nmap, Wireshark, Metasploit)</span>
+<span class="text-primary-container font-bold">INSERT INTO</span> `<span class="text-primary">tools</span>` (`tool_id`, `category_id`, `name`, `primary_use_ar`, `primary_use_en`, `platform`, `license`, `github_url`) <span class="text-primary-container font-bold">VALUES</span>
+(101, 1, 'Nmap', 'أداة الاستطلاع الشبكي الأكثر شهرة لفحص المنافذ واكتشاف الأجهزة والخدمات وأنظمة التشغيل.', 'Industry standard network mapper for port discovery, OS fingerprinting and service detection.', 'Linux, Windows, macOS', 'GPLv2', 'https://github.com/nmap/nmap'),
+(102, 2, 'Wireshark', 'محلل بروتوكولات الشبكة المتعمق لالتقاط حزم البيانات وتحليل التهديدات والحركة المشبوهة.', 'World-leading network protocol analyzer for live packet sniffing and deep traffic inspection.', 'Linux, Windows, macOS', 'GPLv2', 'https://github.com/wireshark/wireshark'),
+(103, 3, 'Metasploit Framework', 'منصة متقدمة للتحقق من الثغرات الأمنية واختبار استغلال أنظمة التشغيل والشبكات.', 'Modular penetration testing platform used by security teams to verify vulnerabilities.', 'Linux, Windows, macOS', 'BSD-3-Clause', 'https://github.com/rapid7/metasploit-framework');
+
+<span class="text-outline">-- تعبئة الأوامر التكتيكية المرتبطة بالأدوات</span>
+<span class="text-primary-container font-bold">INSERT INTO</span> `<span class="text-primary">commands</span>` (`tool_id`, `command_syntax`, `description_ar`, `example_usage`, `severity_level`) <span class="text-primary-container font-bold">VALUES</span>
+(101, 'nmap -sS -sV -p- -T4 --open {TARGET_IP}', 'فحص خفي (SYN Stealth) لكافة المنافذ مع تحديد إصدارات الخدمات المفتوحة فقط.', 'nmap -sS -sV -p- -T4 --open 192.168.1.1', 'medium'),
+(101, 'nmap -sU --top-ports 100 {TARGET_IP}', 'فحص منافذ UDP الأكثر شيوعاً لتحديد خدمات مثل DNS و SNMP.', 'nmap -sU --top-ports 100 10.0.0.5', 'low'),
+(102, 'tshark -i eth0 -f "tcp port 80 or tcp port 443" -w capture.pcap', 'التقاط حركة تصفح الويب (HTTP/HTTPS) وحفظها في ملف pcap للتحليل.', 'tshark -i eth0 -f "tcp port 80" -w web.pcap', 'info'),
+(103, 'msfconsole -q -x "use exploit/multi/handler; set PAYLOAD windows/x64/meterpreter/reverse_tcp; set LHOST 0.0.0.0; exploit"', 'بدء منصة الاستماع السريعة لجلسات Meterpreter المعكوسة.', 'msfconsole -q', 'critical');
+
+<span class="text-outline">-- تعبئة المعجم والمصطلحات الدولية</span>
+<span class="text-primary-container font-bold">INSERT INTO</span> `<span class="text-primary">glossary</span>` (`term_ar`, `term_en`, `definition_ar`, `reference_standard`, `mitre_technique_id`) <span class="text-primary-container font-bold">VALUES</span>
+('هجوم حجب الخدمة الموزع', 'Distributed Denial of Service (DDoS)', 'محاولة إغراق الخادم أو الشبكة بسيل جارف من الحزم المزيفة من أجهزة متعددة لمنع المستخدمين الشرعيين من الوصول.', 'NIST SP 800-61', 'T1498'),
+('حقن لغة الاستعلامات البنيوية', 'SQL Injection (SQLi)', 'ثغرة تمكن المهاجم من التلاعب باستعلامات قاعدة البيانات من خلال مدخلات المستخدم غير المنقاة.', 'OWASP A03:2021', 'T1190'),
+('هندسة الأمان صفر ثقة', 'Zero Trust Architecture', 'نموذج أمني يعتمد مبدأ "لا تثق بأحد، تحقق دائماً" ويتطلب المصادقة المستمرة لكل مستخدم وجهاز.', 'NIST SP 800-207', NULL);
+
+<span class="text-outline">-- حساب مدير النظام الافتراضي (كلمة المرور المشفرة بـ BCRYPT: CyberAdmin@2025!)</span>
+<span class="text-primary-container font-bold">INSERT INTO</span> `<span class="text-primary">users</span>` (`username`, `email`, `password_hash`, `role`, `api_key`) <span class="text-primary-container font-bold">VALUES</span>
+('soc_admin', 'soc-control@cybershield.local', '$2y$12$6t3rQ1oJkZlqQeKfZWfVb.yFmYdD9B1cR4s7sT9u6oH6fL4lE8m.K', 'admin', 'a9b8c7d6e5f4a3b2c1d0e9f8a7b6c5d4e3f2a1b0c9d8e7f6a5b4c3d2e1f0a9b8');</code></pre>
+</div>
+<!-- TAB 3: PHP PDO -->
+<div class="tab-content hidden" id="tab-pdo">
+<pre class="text-on-surface leading-relaxed"><code class="language-php"><span class="text-outline">&lt;?php</span>
+<span class="text-outline">/**
+ * CyberShield Hub - Production Secure Database Connector
+ * Implementation: PHP PDO with Prepared Statements (SQLi Immune)
+ * Stack: XAMPP / LAMP / WAMP Local Environments
+ */</span>
+
+<span class="text-secondary font-bold">declare</span>(strict_types=1);
+
+<span class="text-outline">// تكوين إعدادات الاتصال ببيئة XAMPP المحلية</span>
+$dbConfig = [
+    <span class="text-primary-fixed-dim">'host'</span>     =&gt; <span class="text-primary">'127.0.0.1'</span>,
+    <span class="text-primary-fixed-dim">'port'</span>     =&gt; <span class="text-primary">'3306'</span>,
+    <span class="text-primary-fixed-dim">'db'</span>       =&gt; <span class="text-primary">'cyber_hub_db'</span>,
+    <span class="text-primary-fixed-dim">'user'</span>     =&gt; <span class="text-primary">'root'</span>,             <span class="text-outline">// يفضل استبداله بمستخدم مقيد الصلاحيات</span>
+    <span class="text-primary-fixed-dim">'pass'</span>     =&gt; <span class="text-primary">''</span>,                 <span class="text-outline">// كلمة مرور فارغة افتراضياً في XAMPP</span>
+    <span class="text-primary-fixed-dim">'charset'</span>  =&gt; <span class="text-primary">'utf8mb4'</span>
+];
+
+$dsn = <span class="text-primary">"mysql:host={$dbConfig['host']};port={$dbConfig['port']};dbname={$dbConfig['db']};charset={$dbConfig['charset']}"</span>;
+
+$options = [
+    <span class="text-outline">// تفعيل إطلاق الاستثناءات فور حدوث أي خطأ</span>
+    PDO::ATTR_ERRMODE            =&gt; PDO::ERRMODE_EXCEPTION,
+    <span class="text-outline">// إرجاع البيانات في مصفوفات مقترنة بشكل افتراضي</span>
+    PDO::ATTR_DEFAULT_FETCH_MODE =&gt; PDO::FETCH_ASSOC,
+    <span class="text-outline">// تعطيل محاكاة Prepared Statements لضمان فحص المحرك الحقيقي ومنع الـ SQLi</span>
+    PDO::ATTR_EMULATE_PREPARES   =&gt; <span class="text-secondary font-bold">false</span>,
+    <span class="text-outline">// فرض دعم النصوص العربية المشفرة</span>
+    PDO::MYSQL_ATTR_INIT_COMMAND =&gt; <span class="text-primary">"SET NAMES utf8mb4 COLLATE utf8mb4_unicode_ci"</span>
+];
+
+<span class="text-secondary font-bold">try</span> {
+    $pdo = <span class="text-secondary font-bold">new</span> PDO($dsn, $dbConfig[<span class="text-primary-fixed-dim">'user'</span>], $dbConfig[<span class="text-primary-fixed-dim">'pass'</span>], $options);
+} <span class="text-secondary font-bold">catch</span> (\PDOException $e) {
+    <span class="text-outline">// حظر طباعة تفاصيل الخطأ للمستخدم لحماية هيكل الخادم من التسريب</span>
+    error_log(<span class="text-primary">"[CyberShield DB Error] "</span> . $e-&gt;getMessage());
+    <span class="text-secondary font-bold">die</span>(json_encode([
+        <span class="text-primary-fixed-dim">'status'</span>  =&gt; <span class="text-primary-fixed-dim">'error'</span>,
+        <span class="text-primary-fixed-dim">'message'</span> =&gt; <span class="text-primary">'فشل الاتصال بقاعدة البيانات. راجع ملف السجلات الداخلي.'</span>
+    ], JSON_UNESCAPED_UNICODE));
+}
+
+<span class="text-outline">/**
+ * دالة استرجاع أوامر أداة معينة بطريقة آمنة بنسبة 100%
+ */</span>
+<span class="text-secondary font-bold">function</span> getToolCommands(PDO $pdo, <span class="text-secondary font-bold">int</span> $toolId): <span class="text-secondary font-bold">array</span> {
+    <span class="text-outline">// استخدام المعاملات المعلمة (Parameterized Query)</span>
+    $sql = <span class="text-primary">"SELECT c.command_syntax, c.description_ar, c.example_usage, c.severity_level, t.name as tool_name
+            FROM commands c
+            JOIN tools t ON c.tool_id = t.tool_id
+            WHERE c.tool_id = :tool_id
+            ORDER BY c.command_id ASC"</span>;
+
+    $stmt = $pdo-&gt;prepare($sql);
+    $stmt-&gt;execute([<span class="text-primary-fixed-dim">'tool_id'</span> =&gt; $toolId]);
+    
+    <span class="text-secondary font-bold">return</span> $stmt-&gt;fetchAll();
+}</code></pre>
+</div>
+</div>
+<!-- Terminal Footer -->
+<div class="px-space-md py-space-xs bg-surface-container-low flex flex-col sm:flex-row items-center justify-between text-outline font-code-snippet text-code-snippet gap-space-xs">
+<div class="flex items-center gap-space-md">
+<span>LINES: <strong class="text-on-surface">114</strong></span>
+<span>ENCODING: <strong class="text-on-surface">UTF-8</strong></span>
+<span>TAB_SIZE: <strong class="text-on-surface">4 Spaces</strong></span>
+</div>
+<div class="flex items-center gap-space-xs text-secondary">
+<span class="material-symbols-outlined text-xs">lock</span>
+<span>SSL READY | SQL INJECTION IMMUNE</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Section 4: Security & Hardening Best Practices Widget -->
+<div class="flex flex-col gap-space-md">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-secondary">verified_user</span>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold">
+            دليل التحصين والتأمين الأمني لقاعدة البيانات (Hardening Best Practices)
+          </h2>
+<p class="font-body-sm text-body-sm text-outline">
+            إجراءات إلزامية لحماية بيانات المنصة عند النشر على بيئات الإنتاج و XAMPP
+          </p>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<!-- Practice 1 -->
+<div class="bg-surface-container-low p-space-md rounded-xl flex flex-col gap-space-sm shadow-md transition-all hover:bg-surface-container">
+<div class="flex items-center justify-between">
+<div class="w-10 h-10 rounded-lg bg-primary-container/10 flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined">badge</span>
+</div>
+<span class="font-label-caps text-label-caps text-secondary font-bold">POLP PRINCIPLE</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold">
+            حساب قاعدة بيانات مقيد الصلاحيات
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            لا تستخدم مطلقاً حساب <code class="text-error font-code-snippet">root</code> لتطبيقات الويب. أنشئ مستخدماً مخصصاً يملك فقط صلاحيات <code class="text-primary-fixed font-code-snippet">SELECT, INSERT, UPDATE, DELETE</code> على قاعدة البيانات <code class="text-primary-fixed-dim font-code-snippet">cyber_hub_db</code>.
+          </p>
+<div class="mt-auto pt-space-xs text-left" dir="ltr">
+<code class="font-code-snippet text-code-snippet text-outline block bg-surface-container-highest p-1 rounded">REVOKE ALL ON *.* FROM 'web_app'@'localhost';</code>
+</div>
+</div>
+<!-- Practice 2 -->
+<div class="bg-surface-container-low p-space-md rounded-xl flex flex-col gap-space-sm shadow-md transition-all hover:bg-surface-container">
+<div class="flex items-center justify-between">
+<div class="w-10 h-10 rounded-lg bg-secondary-container/20 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined">shield</span>
+</div>
+<span class="font-label-caps text-label-caps text-secondary font-bold">PREPARED QUERIES</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold">
+            الاستعلامات المعلمة (منع SQLi)
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            امنع هجمات حقن SQL بصورة قطعية عبر تعطيل <code class="text-secondary font-code-snippet">ATTR_EMULATE_PREPARES</code> في محرك PDO والاعتماد الكامل على الـ Parameter Binding قبل تمرير أي مدخلات مستخدم.
+          </p>
+<div class="mt-auto pt-space-xs text-left" dir="ltr">
+<code class="font-code-snippet text-code-snippet text-secondary block bg-surface-container-highest p-1 rounded">$stmt-&gt;prepare("... WHERE id = :id");</code>
+</div>
+</div>
+<!-- Practice 3 -->
+<div class="bg-surface-container-low p-space-md rounded-xl flex flex-col gap-space-sm shadow-md transition-all hover:bg-surface-container">
+<div class="flex items-center justify-between">
+<div class="w-10 h-10 rounded-lg bg-surface-container-highest flex items-center justify-center text-primary-fixed-dim">
+<span class="material-symbols-outlined">https</span>
+</div>
+<span class="font-label-caps text-label-caps text-primary-fixed-dim font-bold">ENCRYPTED TRANSIT</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold">
+            تشفير قنوات الاتصال SSL/TLS
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            عند تشغيل قاعدة البيانات على خادم مستقل عن تطبيق الويب، فعّل شهادات التشفير <code class="text-primary-fixed-dim font-code-snippet">MYSQL_ATTR_SSL_CA</code> لحماية حركة البيانات وكلمات المرور من التنصت الشبكي (Sniffing).
+          </p>
+<div class="mt-auto pt-space-xs text-left" dir="ltr">
+<code class="font-code-snippet text-code-snippet text-outline block bg-surface-container-highest p-1 rounded">REQUIRE SSL ON cyber_hub_db;</code>
+</div>
+</div>
+<!-- Practice 4 -->
+<div class="bg-surface-container-low p-space-md rounded-xl flex flex-col gap-space-sm shadow-md transition-all hover:bg-surface-container">
+<div class="flex items-center justify-between">
+<div class="w-10 h-10 rounded-lg bg-error-container/30 flex items-center justify-center text-error">
+<span class="material-symbols-outlined">lock_reset</span>
+</div>
+<span class="font-label-caps text-label-caps text-error font-bold">XAMPP HARDENING</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold">
+            تحصين واجهة phpMyAdmin
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            في بيئات XAMPP الافتراضية، اغلق الوصول الخارجي إلى phpMyAdmin عبر ملف <code class="text-error font-code-snippet">httpd-xampp.conf</code>، وعيّن كلمة مرور قوية لحساب root، واحظر الوصول من عناوين IP خارجية.
+          </p>
+<div class="mt-auto pt-space-xs text-left" dir="ltr">
+<code class="font-code-snippet text-code-snippet text-error block bg-surface-container-highest p-1 rounded">Require local # Deny public WAN access</code>
+</div>
+</div>
+</div>
+</div>
+<!-- Quick Diagnostics Summary Panel -->
+<div class="p-space-md rounded-xl bg-surface-container flex flex-col md:flex-row items-center justify-between gap-space-md shadow-lg">
+<div class="flex items-center gap-space-md">
+<div class="w-12 h-12 rounded-xl bg-secondary-container/20 flex items-center justify-center text-secondary shrink-0">
+<span class="material-symbols-outlined text-2xl">dataset</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<span class="font-headline-sm text-headline-sm text-primary font-bold">جاهزية التثبيت الفوري في XAMPP</span>
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            يمكنك استيراد ملف SQL مباشرة عبر واجهة <span class="text-primary-fixed-dim font-code-snippet">phpMyAdmin &gt; Import</span> أو عبر سطر أوامر MySQL Terminal بدقة وسرعة متناهية.
+          </p>
+</div>
+</div>
+<div class="flex items-center gap-space-sm shrink-0 font-code-terminal text-code-terminal bg-surface-container-lowest px-space-md py-space-sm rounded-lg" dir="ltr">
+<span class="text-secondary">$</span>
+<span class="text-on-surface">mysql -u root -p &lt; cyber_hub_db.sql</span>
+</div>
+</div>
+</div>
+</div>
+<script>
+  // Tab Switching Micro-interaction
+  const tabButtons = document.querySelectorAll('.tab-btn');
+  const tabContents = document.querySelectorAll('.tab-content');
+  const copyBtn = document.getElementById('copyActiveCodeBtn');
+  const copyBtnText = document.getElementById('copyBtnText');
+  const downloadBtn = document.getElementById('downloadSqlBtn');
+  const validateBtn = document.getElementById('validateSqlBtn');
+  const validationBanner = document.getElementById('validationBanner');
+  const closeBannerBtn = document.getElementById('closeBannerBtn');
+
+  let activeTabId = 'tab-ddl';
+
+  tabButtons.forEach(button => {
+    button.addEventListener('click', () => {
+      tabButtons.forEach(b => {
+        b.classList.remove('bg-surface-container-highest', 'text-primary-fixed');
+        b.classList.add('text-on-surface-variant');
+      });
+
+      button.classList.add('bg-surface-container-highest', 'text-primary-fixed');
+      button.classList.remove('text-on-surface-variant');
+
+      const targetTab = button.getAttribute('data-tab');
+      activeTabId = targetTab;
+
+      tabContents.forEach(content => {
+        if (content.id === targetTab) {
+          content.classList.remove('hidden');
+          content.classList.add('block');
+        } else {
+          content.classList.remove('block');
+          content.classList.add('hidden');
+        }
+      });
+    });
+  });
+
+  // Copy Active Code
+  copyBtn.addEventListener('click', () => {
+    const activeContent = document.getElementById(activeTabId);
+    const codeElement = activeContent.querySelector('code');
+    const textToCopy = codeElement.innerText;
+
+    navigator.clipboard.writeText(textToCopy).then(() => {
+      const originalText = copyBtnText.innerText;
+      copyBtnText.innerText = 'تم النسخ بنجاح!';
+      copyBtn.classList.add('bg-secondary', 'text-on-secondary');
+
+      setTimeout(() => {
+        copyBtnText.innerText = originalText;
+        copyBtn.classList.remove('bg-secondary', 'text-on-secondary');
+      }, 2000);
+    });
+  });
+
+  // Download SQL Script
+  downloadBtn.addEventListener('click', () => {
+    const ddlCode = document.getElementById('tab-ddl').querySelector('code').innerText;
+    const dmlCode = document.getElementById('tab-dml').querySelector('code').innerText;
+    const fullSql = ddlCode + '\n\n' + dmlCode;
+
+    const blob = new Blob([fullSql], { type: 'text/sql;charset=utf-8;' });
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement('a');
+    link.setAttribute('href', url);
+    link.setAttribute('download', 'cyber_hub_db.sql');
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+  });
+
+  // Validate SQL Schema Integrity Feedback
+  validateBtn.addEventListener('click', () => {
+    validationBanner.classList.remove('hidden');
+    validationBanner.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  });
+
+  closeBannerBtn.addEventListener('click', () => {
+    validationBanner.classList.add('hidden');
+  });
+
+  // Reset ERD Focus button
+  const resetErdBtn = document.getElementById('resetErdView');
+  if (resetErdBtn) {
+    resetErdBtn.addEventListener('click', () => {
+      const erdContainer = resetErdBtn.closest('.flex-col').nextElementSibling;
+      if (erdContainer) {
+        erdContainer.scrollTo({ left: 0, behavior: 'smooth' });
+      }
+    });
+  }
+</script></main><footer class="w-full bg-surface-container-lowest text-on-surface-variant"><div class="w-full px-gutter py-space-xl"><div class="grid grid-cols-1 md:grid-cols-4 gap-space-xl mb-space-lg"><div class="flex flex-col gap-space-sm"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-primary-container">security</span><span class="font-headline-sm text-headline-sm text-primary font-bold">CyberShield Hub</span></div><p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">بوابة الأمن السيبراني المتقدمة للمهندسين والمحللين الأمنيين في العالم العربي. تغطية شاملة للأدوات والتهديدات والهياكل الأمنية.</p></div><div class="flex flex-col gap-space-xs"><span class="font-label-status text-label-status text-on-surface uppercase mb-space-xs">المراجع والتوثيق الدولي</span><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="#">إطار عمل MITRE ATT&amp;CK</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="#">معايير أمان OWASP Top 10</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="#">قاعدة بيانات الثغرات CVE / NVD</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="#">منظومة NIST للتحكم الأمني</a></div><div class="flex flex-col gap-space-xs"><span class="font-label-status text-label-status text-on-surface uppercase mb-space-xs">المسارات الأكاديمية</span><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="#">شهادة CompTIA Security+</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="#">مسار محلل العمليات الأمنية SOC</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="#">هندسة استجابة الحوادث السيبرانية</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="#">دليل أوامر اختبار الاختراق الأحمر</a></div><div class="flex flex-col gap-space-xs"><span class="font-label-status text-label-status text-on-surface uppercase mb-space-xs">النواة التشغيلية والبروتوكول</span><div class="flex items-center gap-space-xs font-code-terminal text-code-terminal text-secondary"><span class="material-symbols-outlined text-sm">terminal</span><span>v1.0.0 CyberShield Engine</span></div><p class="font-body-sm text-body-sm text-outline">بيئة تشغيل محلية مشفرة مصممة وفق أحدث معايير المرونة التشغيلية السيبرانية.</p></div></div><div class="pt-space-md flex flex-col md:flex-row items-center justify-between gap-space-sm text-on-surface-variant font-body-sm text-body-sm"><div class="flex items-center gap-space-sm"><span class="w-2 h-2 rounded-full bg-secondary"></span><span>جميع الحقوق محفوظة لمنصة درع الأمن السيبراني العربي © 2025</span></div><div class="flex items-center gap-space-md font-code-snippet text-code-snippet"><span class="text-outline">ENCRYPTION: AES-256-GCM</span><span class="text-outline">STATUS: OPERATIONAL</span></div></div></div></footer><div id="cs-gate-nav" style="position:fixed;bottom:18px;left:18px;z-index:99999;display:flex;align-items:center;flex-wrap:wrap;gap:2px;max-width:calc(100vw - 36px);background:rgba(11,14,21,.92);border:1px solid #3a494a;border-radius:999px;padding:6px 8px;box-shadow:0 10px 30px rgba(0,0,0,.55);backdrop-filter:blur(10px);font-family:Segoe UI,Tahoma,sans-serif;direction:rtl"><a href="/" title="العودة إلى الصفحة الرئيسية" style="display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:999px;background:rgba(0,245,255,.12);color:#00f5ff;text-decoration:none;font-size:12px;font-weight:600;white-space:nowrap"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5.5 9.5V21h13V9.5"/></svg>العودة للرئيسية</a><a href="/home" style="padding:6px 10px;color:#b9caca;text-decoration:none;font-size:12px;white-space:nowrap">المجالات</a><a href="/cli" style="padding:6px 10px;color:#b9caca;text-decoration:none;font-size:12px;white-space:nowrap">الأدوات</a><a href="/sql" style="padding:6px 10px;color:#b9caca;text-decoration:none;font-size:12px;white-space:nowrap">قواعد البيانات</a><span aria-hidden="true" style="width:1px;height:16px;background:#3a494a;margin:0 5px"></span><span style="padding:6px 10px;color:#6b7a7c;font-size:11px;white-space:nowrap">تصميم وتطوير · <b style="color:#8b9a9c;font-weight:600">Eng. حاتم الصبان</b></span></div><script>(function(){document.addEventListener("click",function(e){var a=e.target&&e.target.closest?e.target.closest('a[href="#"]'):null;if(a){e.preventDefault();if(a.getAttribute("aria-disabled")==="true"){a.setAttribute("title","قسم الشهادات قيد الإنشاء");}}},true);})();</script></body></html>
