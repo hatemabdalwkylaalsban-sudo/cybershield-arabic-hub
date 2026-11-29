@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://hatemabdalwkylaalsban-sudo.github.io/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://hatemabdalwkylaalsban-sudo.github.io/home</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://hatemabdalwkylaalsban-sudo.github.io/cli</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://hatemabdalwkylaalsban-sudo.github.io/sql</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://cybershield-arabic.netlify.app/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://cybershield-arabic.netlify.app/home/</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://cybershield-arabic.netlify.app/cli/</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://cybershield-arabic.netlify.app/sql/</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
 </urlset>
