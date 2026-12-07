@@ -150,34 +150,27 @@
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.webmanifest">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"CyberShield Arabic Hub","alternateName":"منصة الأمن السيبراني العربية","url":"https://cybershield-arabic.netlify.app/","inLanguage":"ar","description":"منصة عربية تجمع ٢٧ مجالاً أمنياً، أوامر جاهزة، مرجع قواعد بيانات، ومكتبة فيديوهات.","publisher":{"@type":"Organization","name":"CyberShield Arabic Hub","url":"https://cybershield-arabic.netlify.app/","logo":{"@type":"ImageObject","url":"https://cybershield-arabic.netlify.app/assets/icon-512.png"}}}</script>
+<link rel="stylesheet" href="/assets/site.css">
 </head>
 <body>
 <div class="grid-bg"></div>
 <div class="glow"></div>
 
-<header class="nav">
-  <div class="wrap nav-inner">
-    <a class="brand" href="/">
-      <span class="logo">
-        <svg viewBox="0 0 24 24" fill="none" stroke="#00f5ff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M12 2.5 4.5 5.5v6c0 4.6 3.1 8.6 7.5 10 4.4-1.4 7.5-5.4 7.5-10v-6L12 2.5Z"/>
-          <path d="M9 12l2.2 2.2L15.5 10"/>
-        </svg>
-      </span>
-      <span>
-        <b>CyberShield</b>
-        <span>Arabic Security Hub</span>
-      </span>
+<header class="cs-header" id="csHeader">
+  <div class="cs-hin">
+    <a class="cs-brand" href="/" aria-label="الصفحة الرئيسية">
+      <span class="cs-logo"><svg viewBox="0 0 24 24" fill="none" stroke="#00f5ff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5 4.5 5.5v6c0 4.6 3.1 8.6 7.5 10 4.4-1.4 7.5-5.4 7.5-10v-6L12 2.5Z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg></span>
+      <span><b>CyberShield</b><small>Arabic Security Hub</small></span>
     </a>
-
-    <nav class="links" aria-label="الأقسام">
-      <a href="/home">المجالات</a>
-      <a href="/cli">الأدوات</a>
-      <a href="/sql">قواعد البيانات</a>
-      <a href="/videos">الفيديوهات</a>
-    </nav>
-
+    <nav class="cs-nav" aria-label="أقسام الموقع"><a href="/home">المجالات</a><a href="/cli">الأدوات</a><a href="/sql">قواعد البيانات</a><a href="/videos">الفيديوهات</a></nav>
+    <div class="cs-actions">
+      <div class="cs-lang" role="group" aria-label="لغة الموقع">
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        <button type="button" data-lang="ar" aria-pressed="true">عربي</button>
       </div>
+      <button type="button" class="cs-burger" id="csBurger" aria-label="فتح القائمة" aria-expanded="false">☰</button>
+    </div>
+  </div>
 </header>
 
 <main class="wrap">
@@ -244,17 +237,94 @@
 
   <section class="stats" aria-label="إحصائيات المنصة">
     <div class="stat"><b>27</b><span>مجالاً أمنياً</span></div>
-    <div class="stat"><b>380+</b><span>أداة وأمر</span></div>
+    <div class="stat"><b>430+</b><span>أداة وأمر</span></div>
     <div class="stat"><b>4</b><span>أقسام متكاملة</span></div>
     <div class="stat"><b>100%</b><span>محتوى عربي</span></div>
   </section>
 </main>
 
-<footer>
-  <div class="wrap">
-    <p class="credit">تصميم وتطوير · <b>Eng. حاتم الصبان</b></p>
-    <p>CYBERSHIELD · OPEN ACCESS · v1.0.0</p>
+<footer class="cs-footer">
+  <div class="cs-fin">
+    <div>
+      <a class="cs-brand" href="/" style="margin-bottom:12px">
+        <span class="cs-logo"><svg viewBox="0 0 24 24" fill="none" stroke="#00f5ff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5 4.5 5.5v6c0 4.6 3.1 8.6 7.5 10 4.4-1.4 7.5-5.4 7.5-10v-6L12 2.5Z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg></span>
+        <span><b>CyberShield</b><small>Arabic Security Hub</small></span>
+      </a>
+      <p>منصة عربية مجانية لتعلم الأمن السيبراني: ٢٧ مجالاً، مكتبة أوامر جاهزة، مرجع لقواعد البيانات، ومكتبة فيديوهات — بلا تسجيل.</p>
+      <a class="cs-cc" rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ar">CC BY-NC-SA 4.0</a>
+    </div>
+    <div>
+      <h4>الأقسام</h4>
+      <a href="/home">المجالات</a>
+      <a href="/cli">الأدوات</a>
+      <a href="/sql">قواعد البيانات</a>
+      <a href="/videos">الفيديوهات</a>
+    </div>
+    <div>
+      <h4>قانوني</h4>
+      <a href="/terms/">شروط الاستخدام</a>
+      <a href="/privacy/">سياسة الخصوصية</a>
+      <a href="/disclaimer/">إخلاء المسؤولية</a>
+      <a href="/license/">الترخيص</a>
+    </div>
+  </div>
+  <div class="cs-fbottom">
+    <span>© 2026 منصة درع الأمن السيبراني العربي — جميع الحقوق محفوظة</span>
+    <span>تصميم وتطوير · Eng. حاتم الصبان</span>
   </div>
 </footer>
+<div id="google_translate_element"></div>
+<div class="cs-note" id="csNote">الترجمة الآلية غير متاحة الآن — تحقق من اتصالك بالإنترنت ثم أعد المحاولة.</div>
+<script>
+(function () {
+  var combo = null;
+  function setLang(l) {
+    combo = combo || document.querySelector('.goog-te-combo');
+    if (!combo) return false;
+    combo.value = l;
+    combo.dispatchEvent(new Event('change'));
+    return true;
+  }
+  window.googleTranslateElementInit = function () {
+    new google.translate.TranslateElement(
+      { pageLanguage: 'ar', includedLanguages: 'ar,en', autoDisplay: false },
+      'google_translate_element'
+    );
+    setTimeout(function () { combo = document.querySelector('.goog-te-combo'); }, 800);
+  };
+  function note() {
+    var n = document.getElementById('csNote');
+    if (n) { n.classList.add('show'); setTimeout(function () { n.classList.remove('show'); }, 4000); }
+  }
+  function init() {
+    var s = document.createElement('script');
+    s.src = 'https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit';
+    s.onerror = note;
+    document.body.appendChild(s);
+
+    var burger = document.getElementById('csBurger');
+    var head = document.getElementById('csHeader');
+    if (burger && head) {
+      burger.addEventListener('click', function () {
+        var open = head.classList.toggle('open');
+        burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+    }
+    document.querySelectorAll('.cs-lang button').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var l = b.getAttribute('data-lang');
+        document.querySelectorAll('.cs-lang button').forEach(function (x) {
+          x.setAttribute('aria-pressed', x === b ? 'true' : 'false');
+        });
+        if (!setLang(l)) {
+          setTimeout(function () { if (!setLang(l)) note(); }, 1600);
+        }
+      });
+    });
+  }
+  if (document.readyState !== 'loading') init();
+  else document.addEventListener('DOMContentLoaded', init);
+})();
+</script>
 </body>
 </html>

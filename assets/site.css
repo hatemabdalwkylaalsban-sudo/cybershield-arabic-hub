@@ -1,0 +1,152 @@
+/* ============================================================
+   CyberShield — shared shell (header, footer, legal pages)
+   Loaded by every page after the page's own styles.
+   ============================================================ */
+:root{
+  --cs-bg:#0b0e15; --cs-panel:#0d1119; --cs-line:rgba(38,49,58,.85);
+  --cs-text:#e1e2ec; --cs-muted:#8b9a9c; --cs-cyan:#00f5ff; --cs-green:#4edea3;
+}
+
+/* ---------- header ---------- */
+.cs-header{
+  position:sticky; top:0; left:0; right:0; z-index:900;
+  background:rgba(11,14,21,.9);
+  -webkit-backdrop-filter:blur(14px); backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--cs-line);
+}
+.cs-hin{
+  max-width:1180px; margin:0 auto; padding:0 20px; height:68px;
+  display:flex; align-items:center; justify-content:space-between; gap:18px;
+}
+.cs-brand{display:flex; align-items:center; gap:10px; text-decoration:none; color:var(--cs-text); flex-shrink:0}
+.cs-brand .cs-logo{
+  width:36px; height:36px; border-radius:10px; display:grid; place-items:center;
+  background:rgba(0,245,255,.07); border:1px solid rgba(0,245,255,.28);
+}
+.cs-brand .cs-logo svg{width:21px; height:21px}
+.cs-brand b{display:block; font-size:15px; font-weight:700; line-height:1.15; letter-spacing:.2px}
+.cs-brand small{
+  display:block; font-family:'JetBrains Mono',Consolas,monospace;
+  font-size:9.5px; letter-spacing:.16em; color:var(--cs-muted); text-transform:uppercase;
+}
+.cs-nav{display:flex; align-items:center; gap:2px}
+.cs-nav a{
+  color:#b9caca; text-decoration:none; font-size:13.5px; padding:9px 12px;
+  border-radius:9px; white-space:nowrap; transition:background .18s,color .18s;
+}
+.cs-nav a:hover{background:rgba(0,245,255,.08); color:var(--cs-cyan)}
+.cs-nav a[aria-current="page"]{background:rgba(0,245,255,.1); color:var(--cs-cyan); font-weight:600}
+.cs-actions{display:flex; align-items:center; gap:10px; flex-shrink:0}
+.cs-lang{
+  display:flex; align-items:center; gap:2px; padding:2px; border-radius:8px;
+  background:rgba(255,255,255,.03); border:1px solid rgba(255,255,255,.07);
+}
+.cs-lang button{
+  background:none; border:0; color:#8b9a9c; font:inherit; font-size:12px;
+  padding:5px 9px; border-radius:6px; cursor:pointer; line-height:1;
+}
+.cs-lang button:hover{color:var(--cs-text)}
+.cs-lang button[aria-pressed="true"]{background:rgba(0,245,255,.12); color:var(--cs-cyan); font-weight:700}
+.cs-burger{
+  display:none; width:38px; height:34px; border-radius:8px; cursor:pointer;
+  background:none; border:1px solid rgba(255,255,255,.12); color:var(--cs-text); font-size:15px;
+}
+.cs-note{
+  display:none; position:fixed; bottom:18px; left:50%; transform:translateX(-50%);
+  background:#1b2430; color:#e1e2ec; border:1px solid rgba(0,245,255,.3);
+  padding:10px 16px; border-radius:10px; font-size:13px; z-index:1200;
+}
+.cs-note.show{display:block}
+
+@media (max-width:960px){
+  .cs-nav{
+    position:absolute; top:68px; left:0; right:0; display:none;
+    flex-direction:column; align-items:stretch; gap:2px;
+    background:var(--cs-panel); border-bottom:1px solid var(--cs-line); padding:8px;
+  }
+  .cs-header.open .cs-nav{display:flex}
+  .cs-nav a{padding:11px 12px}
+  .cs-burger{display:block}
+  .cs-brand small{display:none}
+}
+
+/* ---------- footer ---------- */
+.cs-footer{background:#080b11; border-top:1px solid var(--cs-line); color:#9fb0b2; margin-top:64px}
+.cs-fin{
+  max-width:1180px; margin:0 auto; padding:38px 20px 22px;
+  display:grid; grid-template-columns:1.7fr 1fr 1fr; gap:30px;
+}
+.cs-footer h4{
+  margin:0 0 10px; font-size:11.5px; letter-spacing:.14em;
+  text-transform:uppercase; color:#7d8f91; font-weight:600;
+}
+.cs-footer a{display:block; color:#b9caca; text-decoration:none; font-size:13.5px; padding:4px 0}
+.cs-footer a:hover{color:var(--cs-cyan)}
+.cs-footer p{margin:0; font-size:13.5px; line-height:1.9; max-width:40ch}
+.cs-footer a.cs-cc{
+  display:inline-flex; width:auto; align-items:center; gap:6px; margin-top:14px;
+  border:1px solid rgba(255,255,255,.14); border-radius:6px; padding:5px 9px;
+  font-size:11.5px; color:#c9d6d7; text-decoration:none;
+}
+.cs-footer a.cs-cc:hover{border-color:rgba(0,245,255,.5); color:var(--cs-cyan)}
+.cs-fbottom{
+  max-width:1180px; margin:0 auto; padding:14px 20px 26px;
+  border-top:1px solid rgba(255,255,255,.05);
+  display:flex; flex-wrap:wrap; gap:8px 18px; align-items:center; justify-content:space-between;
+  font-size:12.5px; color:#7d8f91;
+}
+@media (max-width:760px){
+  .cs-fin{grid-template-columns:1fr 1fr}
+  .cs-fin > div:first-child{grid-column:1 / -1}
+}
+
+/* ---------- legal / doc pages ---------- */
+.cs-doc{max-width:860px; margin:0 auto; padding:52px 20px 10px}
+.cs-doc h1{font-size:clamp(26px,4vw,38px); line-height:1.35; margin:0 0 10px; color:#fff}
+.cs-doc .cs-meta{color:var(--cs-muted); font-size:13px; margin:0 0 34px}
+.cs-doc h2{font-size:19px; margin:34px 0 10px; color:var(--cs-cyan); font-weight:600}
+.cs-doc p, .cs-doc li{font-size:15px; line-height:2; color:#c3d0d1; margin:0 0 12px}
+.cs-doc ul, .cs-doc ol{padding-inline-start:22px; margin:0 0 16px}
+.cs-doc strong{color:#e9feff}
+.cs-doc a{color:var(--cs-cyan)}
+.cs-doc .cs-box{
+  border:1px solid rgba(0,245,255,.25); background:rgba(0,245,255,.05);
+  border-radius:12px; padding:16px 18px; margin:18px 0;
+}
+.cs-doc .cs-warn{
+  border:1px solid rgba(255,120,90,.35); background:rgba(255,120,90,.06);
+  border-radius:12px; padding:16px 18px; margin:18px 0;
+}
+.cs-doc code{
+  font-family:'JetBrains Mono',Consolas,monospace; font-size:13px;
+  background:rgba(255,255,255,.06); padding:2px 6px; border-radius:5px; color:#9ff;
+}
+.cs-doc table{width:100%; border-collapse:collapse; margin:14px 0 18px; font-size:14px}
+.cs-doc th, .cs-doc td{border:1px solid rgba(255,255,255,.1); padding:9px 11px; text-align:right}
+.cs-doc th{background:rgba(255,255,255,.04); color:#dfe9ea}
+
+/* ---------- google translate cleanup ---------- */
+.goog-te-banner-frame, .goog-te-gadget, .goog-te-gadget-simple, #goog-gt-tt,
+.goog-te-balloon-frame, #google_translate_element, .skiptranslate,
+iframe.skiptranslate, div.skiptranslate{
+  display:none !important; visibility:hidden !important;
+  width:0 !important; height:0 !important; opacity:0 !important;
+}
+body{top:0 !important}
+
+/* ---------- legal pages body ---------- */
+body.cs-legal-body{
+  margin:0; background:var(--cs-bg); color:var(--cs-text);
+  font-family:'IBM Plex Sans Arabic','Segoe UI',Tahoma,sans-serif;
+  -webkit-font-smoothing:antialiased;
+}
+
+/* Google Translate floating button / tooltip frames (non-'goog' class names) */
+.VIpgJd-ZVi9od-xl07Ob-OEVmcd,
+.VIpgJd-ZVi9od-aZ2wEe-wOHMyf,
+.VIpgJd-suEOdc,
+.VIpgJd-yAWNEb-L7lbkb,
+iframe.VIpgJd-ZVi9od-xl07Ob-OEVmcd{
+  display:none !important; visibility:hidden !important;
+  width:0 !important; height:0 !important; opacity:0 !important; pointer-events:none !important;
+}
